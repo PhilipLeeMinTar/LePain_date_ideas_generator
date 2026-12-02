@@ -1,5 +1,38 @@
 [
  {
+  "title": "Birthday Mixer",
+  "start_date": "2026-03-06",
+  "end_date": "2026-12-04",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "arts",
+  "url": "https://thehoneycombers.com/singapore/event/birthday-mixer-life/",
+  "summary": "An arts and culture birthday mixer event."
+ },
+ {
+  "title": "Run Club",
+  "start_date": "2026-03-24",
+  "end_date": "2026-12-29",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "outdoors",
+  "url": "https://thehoneycombers.com/singapore/event/the-life-run-club/",
+  "summary": "A recurring sports and fitness run club session."
+ },
+ {
+  "title": "Cocktails and Close-Up Magic",
+  "start_date": "2026-03-25",
+  "end_date": "2026-12-31",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "nightlife",
+  "url": "https://thehoneycombers.com/singapore/event/bar-magic-live-cocktails-and-magic/",
+  "summary": "An intimate evening of live close-up magic paired with cocktails."
+ },
+ {
   "title": "Sci-Fi Pop-up Library",
   "start_date": "2026-05-14",
   "end_date": "2027-04-11",
@@ -33,6 +66,127 @@
   "summary": "A Disney-themed floral display exhibition hosted at Floral Fantasy."
  },
  {
+  "title": "Central Singapore Market: A Market with a Difference",
+  "start_date": "2026-07-17",
+  "end_date": "2026-12-31",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "market",
+  "url": "https://thehoneycombers.com/singapore/event/discover-a-market-with-a-difference/",
+  "summary": "A unique community market offering food and goods in Central Singapore."
+ },
+ {
+  "title": "Altro Zafferano weekend free-flow drinks",
+  "start_date": "2026-09-04",
+  "end_date": "2026-12-04",
+  "time": null,
+  "venue": "Altro Zafferano",
+  "price": null,
+  "category": "food",
+  "url": "https://thehoneycombers.com/singapore/event/altro-zafferano-toasts-to-the-weekend-with-free-flow-drinks-above-the-city/",
+  "summary": "Weekend free-flow drinks high above the city at Altro Zafferano."
+ },
+ {
+  "title": "New Balance's free running shoe trials at Suntec",
+  "start_date": "2026-09-07",
+  "end_date": "2026-12-07",
+  "time": null,
+  "venue": "Suntec City",
+  "price": "Free",
+  "category": "outdoors",
+  "url": "https://thehoneycombers.com/singapore/event/new-balance-launches-free-running-shoe-trials-at-suntec-city/",
+  "summary": "Free trial sessions for New Balance running shoes at Suntec City."
+ },
+ {
+  "title": "Zentangle Art Workshops at Joo Chiat",
+  "start_date": "2026-09-19",
+  "end_date": "2026-12-06",
+  "time": null,
+  "venue": "Joo Chiat",
+  "price": null,
+  "category": "workshop",
+  "url": "https://thehoneycombers.com/singapore/event/zentangle-art-workshops-at-the-tangled-monk-studio-joo-chiat/",
+  "summary": "A series of Zentangle art workshops hosted in Joo Chiat."
+ },
+ {
+  "title": "BuzzAttack: The Live Game Show Experience in Singapore",
+  "start_date": "2026-09-29",
+  "end_date": "2026-12-29",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "arts",
+  "url": "https://thehoneycombers.com/singapore/event/buzzattack-singapore/",
+  "summary": "An interactive live game show experience in Singapore."
+ },
+ {
+  "title": "Abagold Abalone Festival",
+  "start_date": "2026-10-10",
+  "end_date": "2026-12-12",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "festival",
+  "url": "https://thehoneycombers.com/singapore/event/abagold-abalone-festival-2026/",
+  "summary": "A culinary festival dedicated to premium abalone."
+ },
+ {
+  "title": "Standard Sounds at Cafe Standard",
+  "start_date": "2026-10-16",
+  "end_date": "2026-12-25",
+  "time": null,
+  "venue": "Cafe Standard",
+  "price": null,
+  "category": "music",
+  "url": "https://thehoneycombers.com/singapore/event/standard-sounds-at-cafe-standard/",
+  "summary": "Live music and curated sound sessions at Cafe Standard."
+ },
+ {
+  "title": "Decathlon -18ºC Winter[proof] Capsules",
+  "start_date": "2026-10-29",
+  "end_date": "2026-12-31",
+  "time": null,
+  "venue": "Decathlon",
+  "price": null,
+  "category": "other",
+  "url": "https://thehoneycombers.com/singapore/event/decathlon-18oc-winterproof-capsules/",
+  "summary": "Sub-zero cold-weather testing experience by Decathlon."
+ },
+ {
+  "title": "Yoo Hyun Mi: The Blank Puzzle (The Image Yet to Come)",
+  "start_date": "2026-10-31",
+  "end_date": "2026-12-12",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "arts",
+  "url": "https://thehoneycombers.com/singapore/event/yoo-hyun-mi-the-blank-puzzle-the-image-yet-to-come/",
+  "summary": "An art exhibition by Korean artist Yoo Hyun Mi."
+ },
+ {
+  "title": "A Season Aglow",
+  "start_date": "2026-11-01",
+  "end_date": "2026-12-31",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "festival",
+  "url": "https://thehoneycombers.com/singapore/event/a-season-aglow-at-sofitel-singapore-city-centre/",
+  "summary": "A seasonal festive celebration."
+ },
+ {
+  "title": "Festive season at Neon Pigeon",
+  "start_date": "2026-11-11",
+  "end_date": "2026-12-24",
+  "time": null,
+  "venue": "Neon Pigeon",
+  "price": null,
+  "category": "food",
+  "url": "https://thehoneycombers.com/singapore/event/get-beefy-this-festive-season-at-neon-pigeon/",
+  "summary": "Festive seasonal dining menus at Neon Pigeon."
+ },
+ {
   "title": "The House on the Moon 《明月共此时》by Nelson Yeo",
   "start_date": "2026-11-12",
   "end_date": "2026-12-12",
@@ -48,7 +202,7 @@
   "start_date": "2026-11-13",
   "end_date": "2026-12-31",
   "time": null,
-  "venue": null,
+  "venue": "Frasers Property SG malls",
   "price": null,
   "category": "festival",
   "url": "https://thehoneycombers.com/singapore/event/a-happy-jolly-christmas-with-peanuts-at-the-malls-of-frasers-property-singapore/",
@@ -143,28 +297,6 @@
   "summary": "An art exhibition event hosted as part of Art Week 2026."
  },
  {
-  "title": "Improv Taster Sessions",
-  "start_date": "2026-12-02",
-  "end_date": null,
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "workshop",
-  "url": "https://thehoneycombers.com/singapore/event/improv-taster-sessions-4/",
-  "summary": "An introductory workshop session on improvisational comedy."
- },
- {
-  "title": "You’ll see Queens of the Stone Age World Tour",
-  "start_date": "2026-12-02",
-  "end_date": null,
-  "time": "8pm",
-  "venue": "The Star Theatre",
-  "price": null,
-  "category": "music",
-  "url": "https://ticketmaster.sg/activity/detail/26sg_qotsa",
-  "summary": "Rock band Queens of the Stone Age performs a one-night-only concert in Singapore."
- },
- {
   "title": "5 Seconds Of Summer: Everyone’s A Star! World Tour",
   "start_date": "2026-12-03",
   "end_date": null,
@@ -174,6 +306,17 @@
   "category": "music",
   "url": "https://ticketmaster.sg/activity/detail/26sg_5sos",
   "summary": "Australian alt-rock band 5 Seconds of Summer returns to Singapore on their world tour."
+ },
+ {
+  "title": "2026 BYD Singapore International Marathon",
+  "start_date": "2026-12-04",
+  "end_date": "2026-12-06",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "outdoors",
+  "url": "https://www.thekallang.com.sg/en/update----announcement/2026-byd-singapore-international-marathon.html",
+  "summary": "An annual international marathon event taking place in Singapore."
  },
  {
   "title": "Beyond the Map: Own Your Story on Google",
@@ -224,7 +367,7 @@
   "start_date": "2026-12-04",
   "end_date": "2026-12-06",
   "time": null,
-  "venue": null,
+  "venue": "Frasers House",
   "price": null,
   "category": "arts",
   "url": "https://thehoneycombers.com/singapore/event/the-makers-serambi-glow-festive-edition-at-frasers-house/",
@@ -334,7 +477,7 @@
   "start_date": "2026-12-05",
   "end_date": null,
   "time": null,
-  "venue": null,
+  "venue": "SAFRA Jurong",
   "price": null,
   "category": "festival",
   "url": "https://thehoneycombers.com/singapore/event/safra-jurong-presents-neon-night-fest-2026-k-vibes/",
@@ -374,15 +517,48 @@
   "summary": "A food and drinks event celebrating the 16th anniversary of LeVeL33."
  },
  {
+  "title": "LeVeL33 16th anniversary celebration",
+  "start_date": "2026-12-08",
+  "end_date": null,
+  "time": null,
+  "venue": "LeVeL33",
+  "price": null,
+  "category": "food",
+  "url": "https://thehoneycombers.com/singapore/event/level33-16th-anniversary-celebration/",
+  "summary": "Anniversary celebration event at rooftop restaurant LeVeL33."
+ },
+ {
   "title": "Moxy Hotel's Crew Casting at Zouk Singapore",
+  "start_date": "2026-12-09",
+  "end_date": null,
+  "time": null,
+  "venue": "Zouk Singapore",
+  "price": null,
+  "category": "other",
+  "url": "https://thehoneycombers.com/singapore/event/moxy-singapore-clarke-quay-crew-casting-at-zouk-singapore/",
+  "summary": "A recruitment and crew casting session for Moxy Hotel at Zouk Singapore."
+ },
+ {
+  "title": "New moon in Sagittarius healing circle 2026",
   "start_date": "2026-12-09",
   "end_date": null,
   "time": null,
   "venue": null,
   "price": null,
-  "category": "other",
-  "url": "https://thehoneycombers.com/singapore/event/moxy-singapore-clarke-quay-crew-casting-at-zouk-singapore/",
-  "summary": "A recruitment and crew casting session for Moxy Hotel at Zouk Singapore."
+  "category": "workshop",
+  "url": "https://thehoneycombers.com/singapore/event/new-moon-in-sagittarius-healing-circle-2026/",
+  "summary": "A wellness healing circle aligned with the New Moon in Sagittarius."
+ },
+ {
+  "title": "The Inaugural SneakBack55",
+  "start_date": "2026-12-11",
+  "end_date": null,
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "nightlife",
+  "url": "https://thehoneycombers.com/singapore/event/the-inaugural-sneakback55/",
+  "summary": "The inaugural SneakBack55 event featuring music and nightlife."
  },
  {
   "title": "Slowdive",
