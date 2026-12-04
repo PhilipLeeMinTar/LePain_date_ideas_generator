@@ -231,17 +231,6 @@
   "summary": "Festive installations and holiday activities featuring Mochiak & AhWoo across Lendlease malls."
  },
  {
-  "title": "5 Seconds Of Summer: Everyone’s A Star! World Tour",
-  "start_date": "2026-11-16",
-  "end_date": "2026-12-03",
-  "time": "8pm",
-  "venue": "The Star Theatre",
-  "price": "From $148",
-  "category": "music",
-  "url": "https://ticketmaster.sg/activity/detail/26sg_5sos",
-  "summary": "Australian alt-rock band 5 Seconds of Summer returns to Singapore for a two-night tour."
- },
- {
   "title": "Unwrap this season with family-friendly activities!",
   "start_date": "2026-11-16",
   "end_date": "2026-12-31",
@@ -264,28 +253,6 @@
   "summary": "An arts and cultural celebration installation themed around prosperity and luck."
  },
  {
-  "title": "Camp Lit 2026",
-  "start_date": "2026-12-01",
-  "end_date": "2026-12-03",
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "workshop",
-  "url": "https://thehoneycombers.com/singapore/event/camp-lit-2026-sing-lit-pop-hunters/",
-  "summary": "A literary camp and workshop exploring Sing Lit pop culture."
- },
- {
-  "title": "Design Assembly - Christmas Market",
-  "start_date": "2026-12-02",
-  "end_date": "2026-12-03",
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "market",
-  "url": "https://thehoneycombers.com/singapore/event/design-assembly-christmas-market/",
-  "summary": "A festive Christmas design and shopping market."
- },
- {
   "title": "Illomania",
   "start_date": "2026-12-02",
   "end_date": "2026-12-08",
@@ -295,17 +262,6 @@
   "category": "arts",
   "url": "https://thehoneycombers.com/singapore/event/illomania-mber-art-week-2026/",
   "summary": "An art exhibition event hosted as part of Art Week 2026."
- },
- {
-  "title": "5 Seconds Of Summer: Everyone’s A Star! World Tour",
-  "start_date": "2026-12-03",
-  "end_date": null,
-  "time": "8pm",
-  "venue": "The Star Theatre",
-  "price": "From $148",
-  "category": "music",
-  "url": "https://ticketmaster.sg/activity/detail/26sg_5sos",
-  "summary": "Australian alt-rock band 5 Seconds of Summer returns to Singapore on their world tour."
  },
  {
   "title": "2026 BYD Singapore International Marathon",
@@ -363,6 +319,17 @@
   "summary": "A three-day event hosted at Marina Bay Sands."
  },
  {
+  "title": "Maker's Serambi: Glow Festive Edition",
+  "start_date": "2026-12-04",
+  "end_date": "2026-12-06",
+  "time": null,
+  "venue": "Frasers House",
+  "price": null,
+  "category": "market",
+  "url": "https://thehoneycombers.com/singapore/event/the-makers-serambi-glow-festive-edition-at-frasers-house/",
+  "summary": "A festive market event hosted at Frasers House."
+ },
+ {
   "title": "Maker's Serambi: Glow Festive Edition at Frasers House.",
   "start_date": "2026-12-04",
   "end_date": "2026-12-06",
@@ -405,6 +372,17 @@
   "category": "other",
   "url": "https://thehoneycombers.com/singapore/event/a-curious-christmas-the-great-curious-picnic-by-loccitane-en-provence-and-park-side/",
   "summary": "A festive Christmas picnic event presented by L'Occitane en Provence and Park Side."
+ },
+ {
+  "title": "After Dark ft. Pippi Ciez",
+  "start_date": "2026-12-05",
+  "end_date": "2026-12-06",
+  "time": null,
+  "venue": "Woobar",
+  "price": null,
+  "category": "nightlife",
+  "url": "https://thehoneycombers.com/singapore/event/after-dark-ft-pippi-ciez-at-woobar/",
+  "summary": "Nightlife event featuring Pippi Ciez at Woobar."
  },
  {
   "title": "After Dark ft. Pippi Ciez at Woobar",
@@ -550,6 +528,17 @@
   "summary": "A wellness healing circle aligned with the New Moon in Sagittarius."
  },
  {
+  "title": "Singular Season",
+  "start_date": "2026-12-11",
+  "end_date": "2027-01-03",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "arts",
+  "url": "https://thehoneycombers.com/singapore/event/singular-season-new-works-by-singaporean-artist-loi-cai-xiang/",
+  "summary": "An art exhibition presenting new works by Singaporean artist Loi Cai Xiang."
+ },
+ {
   "title": "The Inaugural SneakBack55",
   "start_date": "2026-12-11",
   "end_date": null,
@@ -559,6 +548,28 @@
   "category": "nightlife",
   "url": "https://thehoneycombers.com/singapore/event/the-inaugural-sneakback55/",
   "summary": "The inaugural SneakBack55 event featuring music and nightlife."
+ },
+ {
+  "title": "Christmas Reimagined",
+  "start_date": "2026-12-12",
+  "end_date": null,
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "music",
+  "url": "https://thehoneycombers.com/singapore/event/ifc-choral-concert-christmas-reimagined/",
+  "summary": "An IFC choral concert featuring reimagined Christmas music."
+ },
+ {
+  "title": "Improv Taster Sessions",
+  "start_date": "2026-12-12",
+  "end_date": null,
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "workshop",
+  "url": "https://thehoneycombers.com/singapore/event/improv-taster-sessions-5/",
+  "summary": "An introductory taster workshop on improv theater skills."
  },
  {
   "title": "Slowdive",
