@@ -1,16 +1,5 @@
 [
  {
-  "title": "Birthday Mixer",
-  "start_date": "2026-03-06",
-  "end_date": "2026-12-04",
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "arts",
-  "url": "https://thehoneycombers.com/singapore/event/birthday-mixer-life/",
-  "summary": "An arts and culture birthday mixer event."
- },
- {
   "title": "Run Club",
   "start_date": "2026-03-24",
   "end_date": "2026-12-29",
@@ -75,17 +64,6 @@
   "category": "market",
   "url": "https://thehoneycombers.com/singapore/event/discover-a-market-with-a-difference/",
   "summary": "A unique community market offering food and goods in Central Singapore."
- },
- {
-  "title": "Altro Zafferano weekend free-flow drinks",
-  "start_date": "2026-09-04",
-  "end_date": "2026-12-04",
-  "time": null,
-  "venue": "Altro Zafferano",
-  "price": null,
-  "category": "food",
-  "url": "https://thehoneycombers.com/singapore/event/altro-zafferano-toasts-to-the-weekend-with-free-flow-drinks-above-the-city/",
-  "summary": "Weekend free-flow drinks high above the city at Altro Zafferano."
  },
  {
   "title": "New Balance's free running shoe trials at Suntec",
@@ -253,6 +231,17 @@
   "summary": "An arts and cultural celebration installation themed around prosperity and luck."
  },
  {
+  "title": "Middle Eastern-inspired Christmas feast at Fat Prince",
+  "start_date": "2026-11-26",
+  "end_date": "2026-12-24",
+  "time": null,
+  "venue": "Fat Prince",
+  "price": null,
+  "category": "food",
+  "url": "https://thehoneycombers.com/singapore/event/indulge-in-a-middle-eastern-inspired-christmas-feast-at-fat-prince/",
+  "summary": "A Middle Eastern-inspired festive Christmas feast served at Fat Prince."
+ },
+ {
   "title": "Illomania",
   "start_date": "2026-12-02",
   "end_date": "2026-12-08",
@@ -273,17 +262,6 @@
   "category": "outdoors",
   "url": "https://www.thekallang.com.sg/en/update----announcement/2026-byd-singapore-international-marathon.html",
   "summary": "An annual international marathon event taking place in Singapore."
- },
- {
-  "title": "Beyond the Map: Own Your Story on Google",
-  "start_date": "2026-12-04",
-  "end_date": null,
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "workshop",
-  "url": "https://thehoneycombers.com/singapore/event/beyond-the-map-own-your-story-on-google/",
-  "summary": "A professional development workshop focusing on Google online presence."
  },
  {
   "title": "Christmas Delights Food Fair & Tasting vol.18",
@@ -339,28 +317,6 @@
   "category": "arts",
   "url": "https://thehoneycombers.com/singapore/event/the-makers-serambi-glow-festive-edition-at-frasers-house/",
   "summary": "A festive arts and culture event by Maker's Serambi."
- },
- {
-  "title": "Two Door Cinema Club",
-  "start_date": "2026-12-04",
-  "end_date": null,
-  "time": "8pm",
-  "venue": "Fort Canning Green @ Fort Canning Park",
-  "price": "From $168",
-  "category": "music",
-  "url": "https://www.sistic.com.sg/events/tdcc1226",
-  "summary": "Two Door Cinema Club performs their debut album Tourist History live at Fort Canning Green."
- },
- {
-  "title": "Two Door Cinema Club 15th Anniversary Tour",
-  "start_date": "2026-12-04",
-  "end_date": null,
-  "time": "8pm",
-  "venue": "Fort Canning Green @ Fort Canning Park",
-  "price": "From $168",
-  "category": "music",
-  "url": "https://www.sistic.com.sg/events/tdcc1226",
-  "summary": "Two Door Cinema Club performs their debut album Tourist History live at Fort Canning Green."
  },
  {
   "title": "A Curious Christmas: The Great Curious Picnic",
