@@ -275,17 +275,6 @@
   "summary": "A festive food fair and tasting event featuring flavours of Yatsushiro."
  },
  {
-  "title": "Dongpo: Life in Poems",
-  "start_date": "2026-12-04",
-  "end_date": "2026-12-05",
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "arts",
-  "url": "https://thehoneycombers.com/singapore/event/dongpo-life-in-poems/",
-  "summary": "A cultural performance celebrating the poetry and life of Su Dongpo."
- },
- {
   "title": "Gravity",
   "start_date": "2026-12-04",
   "end_date": "2026-12-06",
@@ -317,17 +306,6 @@
   "category": "arts",
   "url": "https://thehoneycombers.com/singapore/event/the-makers-serambi-glow-festive-edition-at-frasers-house/",
   "summary": "A festive arts and culture event by Maker's Serambi."
- },
- {
-  "title": "A Curious Christmas: The Great Curious Picnic",
-  "start_date": "2026-12-05",
-  "end_date": null,
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "other",
-  "url": "https://thehoneycombers.com/singapore/event/a-curious-christmas-the-great-curious-picnic-by-loccitane-en-provence-and-park-side/",
-  "summary": "A festive Christmas picnic event presented by L'Occitane en Provence and Park Side."
  },
  {
   "title": "After Dark ft. Pippi Ciez",
@@ -383,39 +361,6 @@
   "category": "other",
   "url": "https://thehoneycombers.com/singapore/event/home-planner-furniture-renovation-expo/",
   "summary": "An exhibition showcasing furniture and home renovation services."
- },
- {
-  "title": "How Can This Be Allowed?",
-  "start_date": "2026-12-05",
-  "end_date": null,
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "comedy",
-  "url": "https://thehoneycombers.com/singapore/event/how-can-this-be-allowed-a-comedy-show-about-pet-peeves-3/",
-  "summary": "A live stand-up comedy show centered on everyday pet peeves."
- },
- {
-  "title": "Life-Defining Moments",
-  "start_date": "2026-12-05",
-  "end_date": null,
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "arts",
-  "url": "https://thehoneycombers.com/singapore/event/life-defining-moments-by-same-height-group/",
-  "summary": "An artistic performance presented by Same Height Group."
- },
- {
-  "title": "Neon Night Fest 2026: K-Vibes",
-  "start_date": "2026-12-05",
-  "end_date": null,
-  "time": null,
-  "venue": "SAFRA Jurong",
-  "price": null,
-  "category": "festival",
-  "url": "https://thehoneycombers.com/singapore/event/safra-jurong-presents-neon-night-fest-2026-k-vibes/",
-  "summary": "A neon-themed musical festival celebrating K-pop vibes at SAFRA Jurong."
  },
  {
   "title": "Chasing Abbey Cyber Celt World Tour",
@@ -559,6 +504,39 @@
   "category": "arts",
   "url": "https://thesmartlocal.com/read/the-story-of-studio-ghibli-singapore/",
   "summary": "An exhibition exploring the iconic works and history of Studio Ghibli."
+ },
+ {
+  "title": "Candylicious Christmas",
+  "start_date": "2026-12-19",
+  "end_date": null,
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "festival",
+  "url": "https://thehoneycombers.com/singapore/event/candylicious-christmas/",
+  "summary": "A festive, candy-themed holiday celebration event."
+ },
+ {
+  "title": "GiveBag Market",
+  "start_date": "2026-12-19",
+  "end_date": null,
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "market",
+  "url": "https://thehoneycombers.com/singapore/event/the-givebag-market-2026/",
+  "summary": "A pop-up community market featuring curated items."
+ },
+ {
+  "title": "Winter solstice circle 2026",
+  "start_date": "2026-12-19",
+  "end_date": null,
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "workshop",
+  "url": "https://thehoneycombers.com/singapore/event/winter-solstice-circle-2026/",
+  "summary": "A seasonal spiritual circle marking the winter solstice."
  },
  {
   "title": "Slowdive Live in Singapore",
