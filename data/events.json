@@ -77,15 +77,15 @@
   "summary": "Free trial sessions for New Balance running shoes at Suntec City."
  },
  {
-  "title": "Zentangle Art Workshops at Joo Chiat",
-  "start_date": "2026-09-19",
-  "end_date": "2026-12-06",
-  "time": null,
-  "venue": "Joo Chiat",
+  "title": "JisuLife Global Experience Store",
+  "start_date": "2026-09-28",
+  "end_date": "2026-12-26",
+  "time": "11:00 am - 10:00 pm",
+  "venue": "260 Orchard Road, Courts Nojima, The Heeren, #01-01, Singapore 238855",
   "price": null,
-  "category": "workshop",
-  "url": "https://thehoneycombers.com/singapore/event/zentangle-art-workshops-at-the-tangled-monk-studio-joo-chiat/",
-  "summary": "A series of Zentangle art workshops hosted in Joo Chiat."
+  "category": "other",
+  "url": "https://thesmartlocal.com/read/jisulife-global-experience-store/",
+  "summary": "A global pop-up experience store by JisuLife located at The Heeren."
  },
  {
   "title": "BuzzAttack: The Live Game Show Experience in Singapore",
@@ -231,6 +231,17 @@
   "summary": "An arts and cultural celebration installation themed around prosperity and luck."
  },
  {
+  "title": "Indian-Inspired festive east at Firangi Superstar",
+  "start_date": "2026-11-26",
+  "end_date": "2026-12-30",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "food",
+  "url": "https://thehoneycombers.com/singapore/event/celebrate-christmas-with-an-indian-inspired-festive-feast-at-firangi-superstar/",
+  "summary": "An Indian-inspired festive dining experience at Firangi Superstar."
+ },
+ {
   "title": "Middle Eastern-inspired Christmas feast at Fat Prince",
   "start_date": "2026-11-26",
   "end_date": "2026-12-24",
@@ -253,105 +264,6 @@
   "summary": "An art exhibition event hosted as part of Art Week 2026."
  },
  {
-  "title": "2026 BYD Singapore International Marathon",
-  "start_date": "2026-12-04",
-  "end_date": "2026-12-06",
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "outdoors",
-  "url": "https://www.thekallang.com.sg/en/update----announcement/2026-byd-singapore-international-marathon.html",
-  "summary": "An annual international marathon event taking place in Singapore."
- },
- {
-  "title": "Christmas Delights Food Fair & Tasting vol.18",
-  "start_date": "2026-12-04",
-  "end_date": "2026-12-06",
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "food",
-  "url": "https://thehoneycombers.com/singapore/event/christmas-delights-flavours-traditions-of-yatsushiro/",
-  "summary": "A festive food fair and tasting event featuring flavours of Yatsushiro."
- },
- {
-  "title": "Gravity",
-  "start_date": "2026-12-04",
-  "end_date": "2026-12-06",
-  "time": "8:00 am - 11:00 pm",
-  "venue": "10 Bayfront Avenue, B1-69/70 The Shoppes, Marina Bay Sands, Singapore 018971",
-  "price": null,
-  "category": "other",
-  "url": "https://thesmartlocal.com/read/gravity-mbs-singapore/",
-  "summary": "A three-day event hosted at Marina Bay Sands."
- },
- {
-  "title": "Maker's Serambi: Glow Festive Edition",
-  "start_date": "2026-12-04",
-  "end_date": "2026-12-06",
-  "time": null,
-  "venue": "Frasers House",
-  "price": null,
-  "category": "market",
-  "url": "https://thehoneycombers.com/singapore/event/the-makers-serambi-glow-festive-edition-at-frasers-house/",
-  "summary": "A festive market event hosted at Frasers House."
- },
- {
-  "title": "Maker's Serambi: Glow Festive Edition at Frasers House.",
-  "start_date": "2026-12-04",
-  "end_date": "2026-12-06",
-  "time": null,
-  "venue": "Frasers House",
-  "price": null,
-  "category": "arts",
-  "url": "https://thehoneycombers.com/singapore/event/the-makers-serambi-glow-festive-edition-at-frasers-house/",
-  "summary": "A festive arts and culture event by Maker's Serambi."
- },
- {
-  "title": "After Dark ft. Pippi Ciez",
-  "start_date": "2026-12-05",
-  "end_date": "2026-12-06",
-  "time": null,
-  "venue": "Woobar",
-  "price": null,
-  "category": "nightlife",
-  "url": "https://thehoneycombers.com/singapore/event/after-dark-ft-pippi-ciez-at-woobar/",
-  "summary": "Nightlife event featuring Pippi Ciez at Woobar."
- },
- {
-  "title": "After Dark ft. Pippi Ciez at Woobar",
-  "start_date": "2026-12-05",
-  "end_date": "2026-12-06",
-  "time": null,
-  "venue": "Woobar",
-  "price": null,
-  "category": "nightlife",
-  "url": "https://thehoneycombers.com/singapore/event/after-dark-ft-pippi-ciez-at-woobar/",
-  "summary": "A nightlife and music event featuring DJ Pippi Ciez at Woobar."
- },
- {
-  "title": "Brazilian Night",
-  "start_date": "2026-12-05",
-  "end_date": "2026-12-06",
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "nightlife",
-  "url": "https://thehoneycombers.com/singapore/event/brazilian-night-feat-marcio-mendes/",
-  "summary": "A nightlife party event featuring Brazilian music by Marcio Mendes."
- },
- {
-  "title": "Doggie Day Out 2026",
-  "start_date": "2026-12-05",
-  "end_date": "2026-12-06",
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "food",
-  "url": "https://thehoneycombers.com/singapore/event/doggie-day-out-2026/",
-  "summary": "A pet-friendly food and lifestyle gathering for dogs and owners."
- },
- {
   "title": "Home Planner Furniture and Renovation Expo",
   "start_date": "2026-12-05",
   "end_date": "2026-12-13",
@@ -361,17 +273,6 @@
   "category": "other",
   "url": "https://thehoneycombers.com/singapore/event/home-planner-furniture-renovation-expo/",
   "summary": "An exhibition showcasing furniture and home renovation services."
- },
- {
-  "title": "Chasing Abbey Cyber Celt World Tour",
-  "start_date": "2026-12-06",
-  "end_date": null,
-  "time": "8pm",
-  "venue": "Esplanade Annexe Studio",
-  "price": "From $128",
-  "category": "music",
-  "url": "https://www.sistic.com.sg/events/ca1226",
-  "summary": "Irish trio Chasing Abbey performs in Singapore for the first time."
  },
  {
   "title": "BBSG 2026",
@@ -429,6 +330,39 @@
   "summary": "A wellness healing circle aligned with the New Moon in Sagittarius."
  },
  {
+  "title": "The Wonder Room",
+  "start_date": "2026-12-09",
+  "end_date": null,
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "arts",
+  "url": "https://thehoneycombers.com/singapore/event/the-wonder-room-an-immersive-evening-of-close-up-magic/",
+  "summary": "An immersive evening experience featuring close-up magic performances."
+ },
+ {
+  "title": "Beauty Fiesta Christmas 2026",
+  "start_date": "2026-12-11",
+  "end_date": "2026-12-20",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "market",
+  "url": "https://thehoneycombers.com/singapore/event/beauty-fiesta-christmas-2026/",
+  "summary": "A festive shopping event featuring various beauty brands and holiday deals."
+ },
+ {
+  "title": "Notting Hill movie screening at The Singtel Wall",
+  "start_date": "2026-12-11",
+  "end_date": null,
+  "time": null,
+  "venue": "The Singtel Wall",
+  "price": null,
+  "category": "arts",
+  "url": "https://thehoneycombers.com/singapore/event/notting-hill-movie-screening-at-the-singtel-wall/",
+  "summary": "A outdoor film screening of the classic movie Notting Hill at The Singtel Wall."
+ },
+ {
   "title": "Singular Season",
   "start_date": "2026-12-11",
   "end_date": "2027-01-03",
@@ -462,6 +396,17 @@
   "summary": "An IFC choral concert featuring reimagined Christmas music."
  },
  {
+  "title": "Christmas Warehouse Sale 2026",
+  "start_date": "2026-12-12",
+  "end_date": "2026-12-13",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "market",
+  "url": "https://thehoneycombers.com/singapore/event/christmas-warehouse-sale-2026/",
+  "summary": "A festive shopping sale event offering Christmas deals and goods."
+ },
+ {
   "title": "Improv Taster Sessions",
   "start_date": "2026-12-12",
   "end_date": null,
@@ -471,6 +416,17 @@
   "category": "workshop",
   "url": "https://thehoneycombers.com/singapore/event/improv-taster-sessions-5/",
   "summary": "An introductory taster workshop on improv theater skills."
+ },
+ {
+  "title": "Jemma's exclusive collections at Takashimaya",
+  "start_date": "2026-12-12",
+  "end_date": "2027-02-28",
+  "time": null,
+  "venue": "Takashimaya",
+  "price": null,
+  "category": "market",
+  "url": "https://thehoneycombers.com/singapore/event/jemmas-two-new-collections-exclusive-at-takashimaya/",
+  "summary": "A showcase of two new collections by Jemma, exclusive to Takashimaya."
  },
  {
   "title": "Slowdive",
@@ -495,6 +451,17 @@
   "summary": "Global sensation BTS stages their comeback world tour with four concerts in Singapore."
  },
  {
+  "title": "Guardians – Exoterica Live Auction 2026",
+  "start_date": "2026-12-18",
+  "end_date": null,
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "arts",
+  "url": "https://thehoneycombers.com/singapore/event/guardians-exoterica-live-auction-2026/",
+  "summary": "A live art auction event titled Guardians – Exoterica."
+ },
+ {
   "title": "The Story of Studio Ghibli",
   "start_date": "2026-12-18",
   "end_date": "2027-07-04",
@@ -515,6 +482,17 @@
   "category": "festival",
   "url": "https://thehoneycombers.com/singapore/event/candylicious-christmas/",
   "summary": "A festive, candy-themed holiday celebration event."
+ },
+ {
+  "title": "Elf movie screening at The Singtel Wall",
+  "start_date": "2026-12-19",
+  "end_date": null,
+  "time": null,
+  "venue": "The Singtel Wall",
+  "price": null,
+  "category": "arts",
+  "url": "https://thehoneycombers.com/singapore/event/elf-movie-screening-at-the-singtel-wall/",
+  "summary": "A festive outdoor screening of the holiday comedy movie Elf."
  },
  {
   "title": "GiveBag Market",
