@@ -66,17 +66,6 @@
   "summary": "A unique community market offering food and goods in Central Singapore."
  },
  {
-  "title": "New Balance's free running shoe trials at Suntec",
-  "start_date": "2026-09-07",
-  "end_date": "2026-12-07",
-  "time": null,
-  "venue": "Suntec City",
-  "price": "Free",
-  "category": "outdoors",
-  "url": "https://thehoneycombers.com/singapore/event/new-balance-launches-free-running-shoe-trials-at-suntec-city/",
-  "summary": "Free trial sessions for New Balance running shoes at Suntec City."
- },
- {
   "title": "JisuLife Global Experience Store",
   "start_date": "2026-09-28",
   "end_date": "2026-12-26",
@@ -229,6 +218,17 @@
   "category": "arts",
   "url": "https://thehoneycombers.com/singapore/event/river-of-luck/",
   "summary": "An arts and cultural celebration installation themed around prosperity and luck."
+ },
+ {
+  "title": "Celebrate Christmas at Fortuna Trattoria",
+  "start_date": "2026-11-26",
+  "end_date": "2026-12-29",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "food",
+  "url": "https://thehoneycombers.com/singapore/event/celebrate-christmas-the-neapolitan-way-at-fortuna-trattoria/",
+  "summary": "Neapolitan-style Christmas dining celebrations at Fortuna Trattoria."
  },
  {
   "title": "Indian-Inspired festive east at Firangi Superstar",
@@ -506,6 +506,17 @@
   "summary": "A pop-up community market featuring curated items."
  },
  {
+  "title": "Jemma personalisation at Tangs",
+  "start_date": "2026-12-19",
+  "end_date": "2026-12-20",
+  "time": null,
+  "venue": "Tangs",
+  "price": null,
+  "category": "other",
+  "url": "https://thehoneycombers.com/singapore/event/jemma-at-tangs-the-jojo-collection-and-the-art-of-personalisation/",
+  "summary": "Personalisation pop-up experience featuring Jemma's JoJo collection at Tangs."
+ },
+ {
   "title": "Winter solstice circle 2026",
   "start_date": "2026-12-19",
   "end_date": null,
@@ -515,6 +526,17 @@
   "category": "workshop",
   "url": "https://thehoneycombers.com/singapore/event/winter-solstice-circle-2026/",
   "summary": "A seasonal spiritual circle marking the winter solstice."
+ },
+ {
+  "title": "Raise your voice and join ROS in our beloved sing-along",
+  "start_date": "2026-12-20",
+  "end_date": null,
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "music",
+  "url": "https://thehoneycombers.com/singapore/event/christmas-with-ros/",
+  "summary": "A festive Christmas sing-along concert with ROS."
  },
  {
   "title": "Slowdive Live in Singapore",
