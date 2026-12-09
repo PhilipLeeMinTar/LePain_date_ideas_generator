@@ -136,7 +136,7 @@
   "start_date": "2026-11-01",
   "end_date": "2026-12-31",
   "time": null,
-  "venue": null,
+  "venue": "Sofitel Singapore City Centre",
   "price": null,
   "category": "festival",
   "url": "https://thehoneycombers.com/singapore/event/a-season-aglow-at-sofitel-singapore-city-centre/",
@@ -224,7 +224,7 @@
   "start_date": "2026-11-26",
   "end_date": "2026-12-29",
   "time": null,
-  "venue": null,
+  "venue": "Fortuna Trattoria",
   "price": null,
   "category": "food",
   "url": "https://thehoneycombers.com/singapore/event/celebrate-christmas-the-neapolitan-way-at-fortuna-trattoria/",
@@ -235,7 +235,7 @@
   "start_date": "2026-11-26",
   "end_date": "2026-12-30",
   "time": null,
-  "venue": null,
+  "venue": "Firangi Superstar",
   "price": null,
   "category": "food",
   "url": "https://thehoneycombers.com/singapore/event/celebrate-christmas-with-an-indian-inspired-festive-feast-at-firangi-superstar/",
@@ -251,17 +251,6 @@
   "category": "food",
   "url": "https://thehoneycombers.com/singapore/event/indulge-in-a-middle-eastern-inspired-christmas-feast-at-fat-prince/",
   "summary": "A Middle Eastern-inspired festive Christmas feast served at Fat Prince."
- },
- {
-  "title": "Illomania",
-  "start_date": "2026-12-02",
-  "end_date": "2026-12-08",
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "arts",
-  "url": "https://thehoneycombers.com/singapore/event/illomania-mber-art-week-2026/",
-  "summary": "An art exhibition event hosted as part of Art Week 2026."
  },
  {
   "title": "Home Planner Furniture and Renovation Expo",
@@ -284,28 +273,6 @@
   "category": "other",
   "url": "https://thehoneycombers.com/singapore/event/the-boys-brigade-share-a-gift-bbsg-project-2026/",
   "summary": "The annual Boys' Brigade Share-A-Gift community project."
- },
- {
-  "title": "LeVeL33 16th anniversary",
-  "start_date": "2026-12-08",
-  "end_date": null,
-  "time": null,
-  "venue": "LeVeL33",
-  "price": null,
-  "category": "food",
-  "url": "https://thehoneycombers.com/singapore/event/level33-16th-anniversary-celebration/",
-  "summary": "A food and drinks event celebrating the 16th anniversary of LeVeL33."
- },
- {
-  "title": "LeVeL33 16th anniversary celebration",
-  "start_date": "2026-12-08",
-  "end_date": null,
-  "time": null,
-  "venue": "LeVeL33",
-  "price": null,
-  "category": "food",
-  "url": "https://thehoneycombers.com/singapore/event/level33-16th-anniversary-celebration/",
-  "summary": "Anniversary celebration event at rooftop restaurant LeVeL33."
  },
  {
   "title": "Moxy Hotel's Crew Casting at Zouk Singapore",
@@ -438,6 +405,17 @@
   "category": "music",
   "url": "https://www.sistic.com.sg/events/slowdive1226",
   "summary": "British shoegaze and dream-pop band Slowdive performs an outdoor set at Fort Canning Green."
+ },
+ {
+  "title": "Koel Ca Phe pop-up on 13 December at Keong Saik",
+  "start_date": "2026-12-13",
+  "end_date": null,
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "food",
+  "url": "https://thehoneycombers.com/singapore/event/koel-ca-phe-x-last-call-society-pop-up-13-december/",
+  "summary": "A food and drink pop-up event featuring Koel Ca Phe and Last Call Society."
  },
  {
   "title": "BTS World Tour Arirang",
