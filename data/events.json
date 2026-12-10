@@ -275,39 +275,6 @@
   "summary": "The annual Boys' Brigade Share-A-Gift community project."
  },
  {
-  "title": "Moxy Hotel's Crew Casting at Zouk Singapore",
-  "start_date": "2026-12-09",
-  "end_date": null,
-  "time": null,
-  "venue": "Zouk Singapore",
-  "price": null,
-  "category": "other",
-  "url": "https://thehoneycombers.com/singapore/event/moxy-singapore-clarke-quay-crew-casting-at-zouk-singapore/",
-  "summary": "A recruitment and crew casting session for Moxy Hotel at Zouk Singapore."
- },
- {
-  "title": "New moon in Sagittarius healing circle 2026",
-  "start_date": "2026-12-09",
-  "end_date": null,
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "workshop",
-  "url": "https://thehoneycombers.com/singapore/event/new-moon-in-sagittarius-healing-circle-2026/",
-  "summary": "A wellness healing circle aligned with the New Moon in Sagittarius."
- },
- {
-  "title": "The Wonder Room",
-  "start_date": "2026-12-09",
-  "end_date": null,
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "arts",
-  "url": "https://thehoneycombers.com/singapore/event/the-wonder-room-an-immersive-evening-of-close-up-magic/",
-  "summary": "An immersive evening experience featuring close-up magic performances."
- },
- {
   "title": "Beauty Fiesta Christmas 2026",
   "start_date": "2026-12-11",
   "end_date": "2026-12-20",
@@ -411,7 +378,7 @@
   "start_date": "2026-12-13",
   "end_date": null,
   "time": null,
-  "venue": null,
+  "venue": "Keong Saik",
   "price": null,
   "category": "food",
   "url": "https://thehoneycombers.com/singapore/event/koel-ca-phe-x-last-call-society-pop-up-13-december/",
@@ -570,6 +537,17 @@
   "category": "music",
   "url": "https://thehoneycombers.com/singapore/event/damien-rice-anniversary-tour/",
   "summary": "Damien Rice performs live in Singapore for his 'O' 25th Anniversary Tour."
+ },
+ {
+  "title": "Yoasobi 10-City Dome & Stadium Tour 2026-2027 袅怖昕 \"Super Planet\"",
+  "start_date": "2027-02-20",
+  "end_date": null,
+  "time": "7pm",
+  "venue": "National Stadium",
+  "price": "From $108",
+  "category": "music",
+  "url": "https://ticketmaster.sg/activity/detail/27sg_yoasobi",
+  "summary": "Japanese pop duo Yoasobi returns to Singapore for a stadium show."
  },
  {
   "title": "Yoasobi 10-City Dome & Stadium Tour 2026-2027 超惑星 “Super Planet”",
