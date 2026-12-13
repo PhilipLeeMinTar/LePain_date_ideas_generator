@@ -88,17 +88,6 @@
   "summary": "An interactive live game show experience in Singapore."
  },
  {
-  "title": "Abagold Abalone Festival",
-  "start_date": "2026-10-10",
-  "end_date": "2026-12-12",
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "festival",
-  "url": "https://thehoneycombers.com/singapore/event/abagold-abalone-festival-2026/",
-  "summary": "A culinary festival dedicated to premium abalone."
- },
- {
   "title": "Standard Sounds at Cafe Standard",
   "start_date": "2026-10-16",
   "end_date": "2026-12-25",
@@ -132,17 +121,6 @@
   "summary": "Sub-zero cold-weather testing experience by Decathlon."
  },
  {
-  "title": "Yoo Hyun Mi: The Blank Puzzle (The Image Yet to Come)",
-  "start_date": "2026-10-31",
-  "end_date": "2026-12-12",
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "arts",
-  "url": "https://thehoneycombers.com/singapore/event/yoo-hyun-mi-the-blank-puzzle-the-image-yet-to-come/",
-  "summary": "An art exhibition by Korean artist Yoo Hyun Mi."
- },
- {
   "title": "A Season Aglow",
   "start_date": "2026-11-01",
   "end_date": "2026-12-31",
@@ -163,17 +141,6 @@
   "category": "food",
   "url": "https://thehoneycombers.com/singapore/event/get-beefy-this-festive-season-at-neon-pigeon/",
   "summary": "Festive seasonal dining menus at Neon Pigeon."
- },
- {
-  "title": "The House on the Moon 《明月共此时》by Nelson Yeo",
-  "start_date": "2026-11-12",
-  "end_date": "2026-12-12",
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "arts",
-  "url": "https://thehoneycombers.com/singapore/event/the-house-on-the-moon-nelson-yeo/",
-  "summary": "An art exhibition and filmic installation created by filmmaker Nelson Yeo."
  },
  {
   "title": "Christmas with Peanuts at Frasers Property SG malls!",
@@ -264,6 +231,28 @@
   "summary": "A Middle Eastern-inspired festive Christmas feast served at Fat Prince."
  },
  {
+  "title": "Cygnet Supper Club presents After Dark with Lark",
+  "start_date": "2026-12-04",
+  "end_date": "2026-12-31",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "food",
+  "url": "https://thehoneycombers.com/singapore/event/cygnet-supper-club-presents-after-dark-with-lark/",
+  "summary": "A late-night supper club and dining experience presented by Cygnet and Lark."
+ },
+ {
+  "title": "Voices of Singapore Christmas Carolling 2026",
+  "start_date": "2026-12-04",
+  "end_date": "2026-12-20",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "music",
+  "url": "https://thehoneycombers.com/singapore/event/voices-of-singapore-christmas-carolling-2026/",
+  "summary": "Choral Christmas carolling performances by Voices of Singapore."
+ },
+ {
   "title": "Home Planner Furniture and Renovation Expo",
   "start_date": "2026-12-05",
   "end_date": "2026-12-13",
@@ -308,17 +297,6 @@
   "summary": "An art exhibition presenting new works by Singaporean artist Loi Cai Xiang."
  },
  {
-  "title": "Christmas Reimagined",
-  "start_date": "2026-12-12",
-  "end_date": null,
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "music",
-  "url": "https://thehoneycombers.com/singapore/event/ifc-choral-concert-christmas-reimagined/",
-  "summary": "An IFC choral concert featuring reimagined Christmas music."
- },
- {
   "title": "Christmas Warehouse Sale 2026",
   "start_date": "2026-12-12",
   "end_date": "2026-12-13",
@@ -328,17 +306,6 @@
   "category": "market",
   "url": "https://thehoneycombers.com/singapore/event/christmas-warehouse-sale-2026/",
   "summary": "A festive shopping sale event offering Christmas deals and goods."
- },
- {
-  "title": "Improv Taster Sessions",
-  "start_date": "2026-12-12",
-  "end_date": null,
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "workshop",
-  "url": "https://thehoneycombers.com/singapore/event/improv-taster-sessions-5/",
-  "summary": "An introductory taster workshop on improv theater skills."
  },
  {
   "title": "Jemma's exclusive collections at Takashimaya",
@@ -352,17 +319,6 @@
   "summary": "A showcase of two new collections by Jemma, exclusive to Takashimaya."
  },
  {
-  "title": "Slowdive",
-  "start_date": "2026-12-12",
-  "end_date": null,
-  "time": "8pm",
-  "venue": "Fort Canning Green @ Fort Canning Park",
-  "price": "$158",
-  "category": "music",
-  "url": "https://www.sistic.com.sg/events/slowdive1226",
-  "summary": "British shoegaze and dream-pop band Slowdive performs an outdoor set at Fort Canning Green."
- },
- {
   "title": "Koel Ca Phe pop-up on 13 December at Keong Saik",
   "start_date": "2026-12-13",
   "end_date": null,
@@ -372,6 +328,17 @@
   "category": "food",
   "url": "https://thehoneycombers.com/singapore/event/koel-ca-phe-x-last-call-society-pop-up-13-december/",
   "summary": "A food and drink pop-up event featuring Koel Ca Phe and Last Call Society."
+ },
+ {
+  "title": "Reiki training and attunement by Singapore psychic",
+  "start_date": "2026-12-14",
+  "end_date": "2026-12-15",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "workshop",
+  "url": "https://thehoneycombers.com/singapore/event/reiki-level-1-and-level-2-training-and-attunement-by-singapore-psychic/",
+  "summary": "A two-day Reiki level 1 and 2 training and attunement workshop."
  },
  {
   "title": "BTS World Tour Arirang",
@@ -495,6 +462,17 @@
   "summary": "Koel Ca Phe x Last Call Society pop-up event at Keong Saik on 20 December."
  },
  {
+  "title": "Plastify Interactive Booth",
+  "start_date": "2026-12-20",
+  "end_date": null,
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "other",
+  "url": "https://thehoneycombers.com/singapore/event/plastify-interactive-booth/",
+  "summary": "An interactive sustainability booth hosted by Plastify."
+ },
+ {
   "title": "Raise your voice and join ROS in our beloved sing-along",
   "start_date": "2026-12-20",
   "end_date": null,
@@ -515,6 +493,39 @@
   "category": "music",
   "url": "https://lamcpresents.com/slowdive-live-in-singapore/",
   "summary": "Shoegaze band Slowdive delivers an atmospheric live performance at Fort Canning Green."
+ },
+ {
+  "title": "Fire up the festivities at Skirt, W Singapore",
+  "start_date": "2026-12-22",
+  "end_date": "2027-01-04",
+  "time": null,
+  "venue": "Skirt, W Singapore",
+  "price": null,
+  "category": "food",
+  "url": "https://thehoneycombers.com/singapore/event/fire-up-the-festivities-at-skirt-w-singapore-sentosa-cove/",
+  "summary": "Festive dining celebrations and grills at Skirt in W Singapore Sentosa Cove."
+ },
+ {
+  "title": "The Medusa Christmas Party",
+  "start_date": "2026-12-23",
+  "end_date": "2026-12-24",
+  "time": null,
+  "venue": "Medusa",
+  "price": null,
+  "category": "nightlife",
+  "url": "https://thehoneycombers.com/singapore/event/celebrate-christmas-the-italian-way-at-medusas-natale-italiano-party/",
+  "summary": "An Italian-themed Christmas party celebration at Medusa."
+ },
+ {
+  "title": "Celebrate Christmas with Natale at Medusa",
+  "start_date": "2026-12-24",
+  "end_date": "2026-12-25",
+  "time": null,
+  "venue": "Medusa",
+  "price": null,
+  "category": "food",
+  "url": "https://thehoneycombers.com/singapore/event/celebrate-christmas-with-natale-at-medusa/",
+  "summary": "Festive Italian Christmas dining experience at Medusa."
  },
  {
   "title": "Jay Chou “Carnival II” World Tour 2027 in Singapore",
