@@ -253,6 +253,17 @@
   "summary": "Choral Christmas carolling performances by Voices of Singapore."
  },
  {
+  "title": "Celebrate the festive season with ATLAS",
+  "start_date": "2026-12-07",
+  "end_date": "2026-12-30",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "food",
+  "url": "https://thehoneycombers.com/singapore/event/celebrate-the-festive-season-with-atlas/",
+  "summary": "Holiday festive dining experiences offered at ATLAS bar."
+ },
+ {
   "title": "BBSG 2026",
   "start_date": "2026-12-08",
   "end_date": "2026-12-31",
@@ -262,6 +273,17 @@
   "category": "other",
   "url": "https://thehoneycombers.com/singapore/event/the-boys-brigade-share-a-gift-bbsg-project-2026/",
   "summary": "The annual Boys' Brigade Share-A-Gift community project."
+ },
+ {
+  "title": "Festive at Courtyard by Marriott Singapore Novena",
+  "start_date": "2026-12-08",
+  "end_date": "2027-01-10",
+  "time": null,
+  "venue": "Courtyard by Marriott Singapore Novena",
+  "price": null,
+  "category": "food",
+  "url": "https://thehoneycombers.com/singapore/event/from-festive-tables-to-midnight-toasts-at-courtyard-by-marriott-singapore-novena/",
+  "summary": "Festive dining experiences and midnight toasts at Courtyard by Marriott Singapore Novena."
  },
  {
   "title": "Beauty Fiesta Christmas 2026",
@@ -286,6 +308,17 @@
   "summary": "An art exhibition presenting new works by Singaporean artist Loi Cai Xiang."
  },
  {
+  "title": "BTS The City Arirang @ the National Museum of Singapore",
+  "start_date": "2026-12-12",
+  "end_date": "2026-12-31",
+  "time": null,
+  "venue": "National Museum of Singapore",
+  "price": null,
+  "category": "arts",
+  "url": "https://thehoneycombers.com/singapore/event/bts-the-city-arirang-at-the-national-museum-of-singapore/",
+  "summary": "A BTS cultural exhibition held at the National Museum of Singapore."
+ },
+ {
   "title": "Jemma's exclusive collections at Takashimaya",
   "start_date": "2026-12-12",
   "end_date": "2027-02-28",
@@ -295,17 +328,6 @@
   "category": "market",
   "url": "https://thehoneycombers.com/singapore/event/jemmas-two-new-collections-exclusive-at-takashimaya/",
   "summary": "A showcase of two new collections by Jemma, exclusive to Takashimaya."
- },
- {
-  "title": "Reiki training and attunement by Singapore psychic",
-  "start_date": "2026-12-14",
-  "end_date": "2026-12-15",
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "workshop",
-  "url": "https://thehoneycombers.com/singapore/event/reiki-level-1-and-level-2-training-and-attunement-by-singapore-psychic/",
-  "summary": "A two-day Reiki level 1 and 2 training and attunement workshop."
  },
  {
   "title": "BTS World Tour Arirang",
@@ -339,6 +361,17 @@
   "category": "arts",
   "url": "https://thesmartlocal.com/read/the-story-of-studio-ghibli-singapore/",
   "summary": "An exhibition exploring the iconic works and history of Studio Ghibli."
+ },
+ {
+  "title": "Twilight: Flea & Feast",
+  "start_date": "2026-12-18",
+  "end_date": "2026-12-20",
+  "time": null,
+  "venue": "Suntec Singapore",
+  "price": null,
+  "category": "market",
+  "url": "https://thehoneycombers.com/singapore/event/twilight-flea-feast-at-suntec-singapore/",
+  "summary": "A popular flea and food market festival at Suntec Singapore."
  },
  {
   "title": "Candylicious Christmas",
@@ -495,6 +528,17 @@
   "summary": "Festive Italian Christmas dining experience at Medusa."
  },
  {
+  "title": "Christmas above the Bay at Ce La Vi Singapore",
+  "start_date": "2026-12-24",
+  "end_date": "2026-12-25",
+  "time": null,
+  "venue": "Ce La Vi Singapore",
+  "price": null,
+  "category": "nightlife",
+  "url": "https://thehoneycombers.com/singapore/event/christmas-above-the-bay-at-ce-la-vi-singapore/",
+  "summary": "Rooftop Christmas celebrations at Ce La Vi Singapore."
+ },
+ {
   "title": "Jay Chou “Carnival II” World Tour 2027 in Singapore",
   "start_date": "2027-01-08",
   "end_date": "2027-01-10",
@@ -515,6 +559,17 @@
   "category": "music",
   "url": "https://ticketmaster.sg/activity/detail/27sg_westlife",
   "summary": "Irish boyband Westlife celebrates their 25th anniversary with a two-night revival tour."
+ },
+ {
+  "title": "The Higher Reset | A HoneyGlow Dinner",
+  "start_date": "2027-01-28",
+  "end_date": null,
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "food",
+  "url": "https://thehoneycombers.com/singapore/event/the-higher-reset-honeyglow-dinner/",
+  "summary": "An exclusive HoneyGlow dinner experience."
  },
  {
   "title": "Maroon 5 Asia 2027",
