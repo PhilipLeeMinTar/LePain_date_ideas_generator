@@ -341,17 +341,6 @@
   "summary": "Global sensation BTS stages their comeback world tour with four concerts in Singapore."
  },
  {
-  "title": "Guardians – Exoterica Live Auction 2026",
-  "start_date": "2026-12-18",
-  "end_date": null,
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "arts",
-  "url": "https://thehoneycombers.com/singapore/event/guardians-exoterica-live-auction-2026/",
-  "summary": "A live art auction event titled Guardians – Exoterica."
- },
- {
   "title": "The Story of Studio Ghibli",
   "start_date": "2026-12-18",
   "end_date": "2027-07-04",
@@ -537,6 +526,28 @@
   "category": "nightlife",
   "url": "https://thehoneycombers.com/singapore/event/christmas-above-the-bay-at-ce-la-vi-singapore/",
   "summary": "Rooftop Christmas celebrations at Ce La Vi Singapore."
+ },
+ {
+  "title": "Choose Your Indulgence: The Festive Edition at Cygnet",
+  "start_date": "2026-12-25",
+  "end_date": null,
+  "time": null,
+  "venue": "Cygnet",
+  "price": null,
+  "category": "food",
+  "url": "https://thehoneycombers.com/singapore/event/choose-your-indulgence-the-festive-edition-at-cygnet/",
+  "summary": "Indulge in a specially curated holiday feast at Cygnet on Christmas Day."
+ },
+ {
+  "title": "Bach Collegium Japan: Handel’s Messiah",
+  "start_date": "2026-12-26",
+  "end_date": "2026-12-27",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "music",
+  "url": "https://thehoneycombers.com/singapore/event/bach-collegium-japan-handels-messiah/",
+  "summary": "The renowned Bach Collegium Japan presents a live performance of Handel’s choral masterpiece, Messiah."
  },
  {
   "title": "Jay Chou “Carnival II” World Tour 2027 in Singapore",
