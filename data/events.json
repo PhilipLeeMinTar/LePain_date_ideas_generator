@@ -363,39 +363,6 @@
   "summary": "A popular flea and food market festival at Suntec Singapore."
  },
  {
-  "title": "Candylicious Christmas",
-  "start_date": "2026-12-19",
-  "end_date": null,
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "festival",
-  "url": "https://thehoneycombers.com/singapore/event/candylicious-christmas/",
-  "summary": "A festive, candy-themed holiday celebration event."
- },
- {
-  "title": "Elf movie screening at The Singtel Wall",
-  "start_date": "2026-12-19",
-  "end_date": null,
-  "time": null,
-  "venue": "The Singtel Wall",
-  "price": null,
-  "category": "arts",
-  "url": "https://thehoneycombers.com/singapore/event/elf-movie-screening-at-the-singtel-wall/",
-  "summary": "A festive outdoor screening of the holiday comedy movie Elf."
- },
- {
-  "title": "GiveBag Market",
-  "start_date": "2026-12-19",
-  "end_date": null,
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "market",
-  "url": "https://thehoneycombers.com/singapore/event/the-givebag-market-2026/",
-  "summary": "A pop-up community market featuring curated items."
- },
- {
   "title": "Jemma personalisation at Tangs",
   "start_date": "2026-12-19",
   "end_date": "2026-12-20",
@@ -405,17 +372,6 @@
   "category": "other",
   "url": "https://thehoneycombers.com/singapore/event/jemma-at-tangs-the-jojo-collection-and-the-art-of-personalisation/",
   "summary": "Personalisation pop-up experience featuring Jemma's JoJo collection at Tangs."
- },
- {
-  "title": "Winter solstice circle 2026",
-  "start_date": "2026-12-19",
-  "end_date": null,
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "workshop",
-  "url": "https://thehoneycombers.com/singapore/event/winter-solstice-circle-2026/",
-  "summary": "A seasonal spiritual circle marking the winter solstice."
  },
  {
   "title": "Christmas floral art creative workshop in Ang Mo Kio",
@@ -548,6 +504,61 @@
   "category": "music",
   "url": "https://thehoneycombers.com/singapore/event/bach-collegium-japan-handels-messiah/",
   "summary": "The renowned Bach Collegium Japan presents a live performance of Handel’s choral masterpiece, Messiah."
+ },
+ {
+  "title": "A Philharmonic New Year's Eve 2027 Gala Concert",
+  "start_date": "2026-12-31",
+  "end_date": null,
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "music",
+  "url": "https://thehoneycombers.com/singapore/event/a-philharmonic-new-years-eve-2027-gala-concert/",
+  "summary": "A philharmonic gala concert ringing in New Year's Eve 2027."
+ },
+ {
+  "title": "NYE beach countdown party & BBQ at Coastes",
+  "start_date": "2026-12-31",
+  "end_date": "2027-01-01",
+  "time": null,
+  "venue": "Coastes",
+  "price": null,
+  "category": "nightlife",
+  "url": "https://thehoneycombers.com/singapore/event/nye-2026-at-coastes-beach-bbq-live-music-countdown-party/",
+  "summary": "A seaside New Year's Eve celebration with beach BBQ, live music, and a countdown party at Coastes."
+ },
+ {
+  "title": "New Year’s Eve dinner at Cygnet",
+  "start_date": "2026-12-31",
+  "end_date": null,
+  "time": null,
+  "venue": "Cygnet",
+  "price": null,
+  "category": "food",
+  "url": "https://thehoneycombers.com/singapore/event/new-years-eve-dinner-at-cygnet/",
+  "summary": "A celebratory New Year's Eve dining experience at Cygnet."
+ },
+ {
+  "title": "Pop, Pour & Indulge at Cygnet Bar",
+  "start_date": "2026-12-31",
+  "end_date": "2027-01-01",
+  "time": null,
+  "venue": "Cygnet Bar",
+  "price": null,
+  "category": "nightlife",
+  "url": "https://thehoneycombers.com/singapore/event/pop-pour-indulge-at-cygnet-bar/",
+  "summary": "Celebrate the new year with drinks and countdown festivities at Cygnet Bar."
+ },
+ {
+  "title": "Woobar's Eclipse: Black & Bronze Countdown Party",
+  "start_date": "2026-12-31",
+  "end_date": null,
+  "time": null,
+  "venue": "Woobar",
+  "price": null,
+  "category": "nightlife",
+  "url": "https://thehoneycombers.com/singapore/event/ring-in-2027-at-woobars-eclipse-black-bronze-countdown-party/",
+  "summary": "Ring in 2027 in style at Woobar's Black & Bronze countdown party."
  },
  {
   "title": "Jay Chou “Carnival II” World Tour 2027 in Singapore",
