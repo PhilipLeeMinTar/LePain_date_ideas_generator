@@ -407,6 +407,28 @@
   "summary": "A philharmonic gala concert ringing in New Year's Eve 2027."
  },
  {
+  "title": "Countdown at Sohaus, Moutai House Singapore",
+  "start_date": "2026-12-31",
+  "end_date": "2027-01-01",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "nightlife",
+  "url": "https://thehoneycombers.com/singapore/event/countdown-at-sohaus-moutai-house-singapore/",
+  "summary": "New Year's Eve countdown party at Sohaus in Moutai House Singapore."
+ },
+ {
+  "title": "Countdown to 2027 in nature's embrace",
+  "start_date": "2026-12-31",
+  "end_date": null,
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "food",
+  "url": "https://thehoneycombers.com/singapore/event/countdown-to-2027-in-natures-embrace/",
+  "summary": "New Year's Eve countdown dining event set in nature."
+ },
+ {
   "title": "Green Lights, New Heights: NYE at Canopy Changi Village",
   "start_date": "2026-12-31",
   "end_date": "2027-01-01",
@@ -427,6 +449,28 @@
   "category": "nightlife",
   "url": "https://thehoneycombers.com/singapore/event/nye-2026-at-coastes-beach-bbq-live-music-countdown-party/",
   "summary": "A seaside New Year's Eve celebration with beach BBQ, live music, and a countdown party at Coastes."
+ },
+ {
+  "title": "NYE celebration in the rainforest at Planter's Shed",
+  "start_date": "2026-12-31",
+  "end_date": null,
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "food",
+  "url": "https://thehoneycombers.com/singapore/event/a-new-years-eve-celebration-in-the-rainforest-at-planters-shed/",
+  "summary": "Rainforest-themed New Year's Eve celebration at Planter's Shed."
+ },
+ {
+  "title": "New Year's Eve Party at The Standard",
+  "start_date": "2026-12-31",
+  "end_date": null,
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "nightlife",
+  "url": "https://thehoneycombers.com/singapore/event/its-a-circus-out-here-new-years-eve-at-the-standard-singapore/",
+  "summary": "Circus-themed New Year's Eve party at The Standard."
  },
  {
   "title": "New Year's Eve countdown at Allora Ristorante & Bar",
@@ -526,6 +570,17 @@
   "category": "music",
   "url": "https://ticketmaster.sg/activity/detail/27sg_westlife",
   "summary": "Irish boyband Westlife celebrates their 25th anniversary with a two-night revival tour."
+ },
+ {
+  "title": "Singapore Art Week 2027",
+  "start_date": "2027-01-21",
+  "end_date": "2027-01-31",
+  "time": "10:00 am - 10:00 pm",
+  "venue": null,
+  "price": null,
+  "category": "arts",
+  "url": "https://thesmartlocal.com/read/singapore-art-week-2027/",
+  "summary": "An annual islandwide celebration of visual arts showcasing diverse exhibitions and performances."
  },
  {
   "title": "The Higher Reset | A HoneyGlow Dinner",
