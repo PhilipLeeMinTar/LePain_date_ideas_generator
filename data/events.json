@@ -143,17 +143,6 @@
   "summary": "A seasonal festive celebration."
  },
  {
-  "title": "Festive season at Neon Pigeon",
-  "start_date": "2026-11-11",
-  "end_date": "2026-12-24",
-  "time": null,
-  "venue": "Neon Pigeon",
-  "price": null,
-  "category": "food",
-  "url": "https://thehoneycombers.com/singapore/event/get-beefy-this-festive-season-at-neon-pigeon/",
-  "summary": "Festive seasonal dining menus at Neon Pigeon."
- },
- {
   "title": "Christmas with Peanuts at Frasers Property SG malls!",
   "start_date": "2026-11-13",
   "end_date": "2026-12-31",
@@ -231,22 +220,11 @@
   "summary": "An Indian-inspired festive dining experience at Firangi Superstar."
  },
  {
-  "title": "Middle Eastern-inspired Christmas feast at Fat Prince",
-  "start_date": "2026-11-26",
-  "end_date": "2026-12-24",
-  "time": null,
-  "venue": "Fat Prince",
-  "price": null,
-  "category": "food",
-  "url": "https://thehoneycombers.com/singapore/event/indulge-in-a-middle-eastern-inspired-christmas-feast-at-fat-prince/",
-  "summary": "A Middle Eastern-inspired festive Christmas feast served at Fat Prince."
- },
- {
   "title": "Cygnet Supper Club presents After Dark with Lark",
   "start_date": "2026-12-04",
   "end_date": "2026-12-31",
   "time": null,
-  "venue": null,
+  "venue": "Cygnet Supper Club",
   "price": null,
   "category": "food",
   "url": "https://thehoneycombers.com/singapore/event/cygnet-supper-club-presents-after-dark-with-lark/",
@@ -284,6 +262,17 @@
   "category": "food",
   "url": "https://thehoneycombers.com/singapore/event/from-festive-tables-to-midnight-toasts-at-courtyard-by-marriott-singapore-novena/",
   "summary": "Festive dining experiences and midnight toasts at Courtyard by Marriott Singapore Novena."
+ },
+ {
+  "title": "Palimpsest – A solo exhibition by Lim Tze Peng",
+  "start_date": "2026-12-11",
+  "end_date": "2026-12-27",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "arts",
+  "url": "https://thehoneycombers.com/singapore/event/palimpsest-a-solo-exhibition-by-lim-tze-peng/",
+  "summary": "A solo art exhibition titled Palimpsest featuring works by Lim Tze Peng."
  },
  {
   "title": "Singular Season",
@@ -339,17 +328,6 @@
   "category": "food",
   "url": "https://thehoneycombers.com/singapore/event/fire-up-the-festivities-at-skirt-w-singapore-sentosa-cove/",
   "summary": "Festive dining celebrations and grills at Skirt in W Singapore Sentosa Cove."
- },
- {
-  "title": "The Medusa Christmas Party",
-  "start_date": "2026-12-23",
-  "end_date": "2026-12-24",
-  "time": null,
-  "venue": "Medusa",
-  "price": null,
-  "category": "nightlife",
-  "url": "https://thehoneycombers.com/singapore/event/celebrate-christmas-the-italian-way-at-medusas-natale-italiano-party/",
-  "summary": "An Italian-themed Christmas party celebration at Medusa."
  },
  {
   "title": "Celebrate Christmas with Natale at Medusa",
