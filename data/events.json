@@ -88,17 +88,6 @@
   "summary": "An interactive live game show experience in Singapore."
  },
  {
-  "title": "Standard Sounds at Cafe Standard",
-  "start_date": "2026-10-16",
-  "end_date": "2026-12-25",
-  "time": null,
-  "venue": "Cafe Standard",
-  "price": null,
-  "category": "music",
-  "url": "https://thehoneycombers.com/singapore/event/standard-sounds-at-cafe-standard/",
-  "summary": "Live music and curated sound sessions at Cafe Standard."
- },
- {
   "title": "Decathlon -18 dC Winter[proof] Capsules",
   "start_date": "2026-10-29",
   "end_date": "2026-12-31",
@@ -308,6 +297,17 @@
   "summary": "A showcase of two new collections by Jemma, exclusive to Takashimaya."
  },
  {
+  "title": "A harvest-to-table Christmas at Forage",
+  "start_date": "2026-12-15",
+  "end_date": "2026-12-30",
+  "time": null,
+  "venue": "Forage",
+  "price": null,
+  "category": "food",
+  "url": "https://thehoneycombers.com/singapore/event/a-harvest-to-table-christmas-at-forage/",
+  "summary": "A harvest-to-table festive dining celebration at Forage."
+ },
+ {
   "title": "The Story of Studio Ghibli",
   "start_date": "2026-12-18",
   "end_date": "2027-07-04",
@@ -330,39 +330,6 @@
   "summary": "Festive dining celebrations and grills at Skirt in W Singapore Sentosa Cove."
  },
  {
-  "title": "Celebrate Christmas with Natale at Medusa",
-  "start_date": "2026-12-24",
-  "end_date": "2026-12-25",
-  "time": null,
-  "venue": "Medusa",
-  "price": null,
-  "category": "food",
-  "url": "https://thehoneycombers.com/singapore/event/celebrate-christmas-with-natale-at-medusa/",
-  "summary": "Festive Italian Christmas dining experience at Medusa."
- },
- {
-  "title": "Christmas above the Bay at Ce La Vi Singapore",
-  "start_date": "2026-12-24",
-  "end_date": "2026-12-25",
-  "time": null,
-  "venue": "Ce La Vi Singapore",
-  "price": null,
-  "category": "nightlife",
-  "url": "https://thehoneycombers.com/singapore/event/christmas-above-the-bay-at-ce-la-vi-singapore/",
-  "summary": "Rooftop Christmas celebrations at Ce La Vi Singapore."
- },
- {
-  "title": "Choose Your Indulgence: The Festive Edition at Cygnet",
-  "start_date": "2026-12-25",
-  "end_date": null,
-  "time": null,
-  "venue": "Cygnet",
-  "price": null,
-  "category": "food",
-  "url": "https://thehoneycombers.com/singapore/event/choose-your-indulgence-the-festive-edition-at-cygnet/",
-  "summary": "Indulge in a specially curated holiday feast at Cygnet on Christmas Day."
- },
- {
   "title": "Bach Collegium Japan: Handel’s Messiah",
   "start_date": "2026-12-26",
   "end_date": "2026-12-27",
@@ -372,6 +339,17 @@
   "category": "music",
   "url": "https://thehoneycombers.com/singapore/event/bach-collegium-japan-handels-messiah/",
   "summary": "The renowned Bach Collegium Japan presents a live performance of Handel’s choral masterpiece, Messiah."
+ },
+ {
+  "title": "ActiveSG Year-End Fiesta",
+  "start_date": "2026-12-27",
+  "end_date": null,
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "festival",
+  "url": "https://thehoneycombers.com/singapore/event/activesg-year-end-fiesta/",
+  "summary": "A celebratory year-end sports and fitness fiesta organized by ActiveSG."
  },
  {
   "title": "A Philharmonic New Year's Eve 2027 Gala Concert",
@@ -385,11 +363,22 @@
   "summary": "A philharmonic gala concert ringing in New Year's Eve 2027."
  },
  {
+  "title": "A Very Firangi New Year",
+  "start_date": "2026-12-31",
+  "end_date": null,
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "food",
+  "url": "https://thehoneycombers.com/singapore/event/a-very-firangi-new-year/",
+  "summary": "A festive New Year's Eve dining celebration."
+ },
+ {
   "title": "Countdown at Sohaus, Moutai House Singapore",
   "start_date": "2026-12-31",
   "end_date": "2027-01-01",
   "time": null,
-  "venue": null,
+  "venue": "Sohaus, Moutai House Singapore",
   "price": null,
   "category": "nightlife",
   "url": "https://thehoneycombers.com/singapore/event/countdown-at-sohaus-moutai-house-singapore/",
@@ -407,6 +396,17 @@
   "summary": "New Year's Eve countdown dining event set in nature."
  },
  {
+  "title": "Fat & Fabulous: NYE Edition at Fat Prince",
+  "start_date": "2026-12-31",
+  "end_date": null,
+  "time": null,
+  "venue": "Fat Prince",
+  "price": null,
+  "category": "food",
+  "url": "https://thehoneycombers.com/singapore/event/fat-fabulous-nye-edition-at-fat-prince/",
+  "summary": "A special New Year's Eve edition dining party at Fat Prince."
+ },
+ {
   "title": "Green Lights, New Heights: NYE at Canopy Changi Village",
   "start_date": "2026-12-31",
   "end_date": "2027-01-01",
@@ -416,6 +416,17 @@
   "category": "nightlife",
   "url": "https://thehoneycombers.com/singapore/event/green-lights-new-heights-new-years-eve-party-at-canopy-changi-village/",
   "summary": "New Year's Eve countdown party held at Canopy Changi Village."
+ },
+ {
+  "title": "Kiss 2026 Goodbye with Neon Pigeon",
+  "start_date": "2026-12-31",
+  "end_date": null,
+  "time": null,
+  "venue": "Neon Pigeon",
+  "price": null,
+  "category": "food",
+  "url": "https://thehoneycombers.com/singapore/event/kiss-2026-goodbye-with-neon-pigeon/",
+  "summary": "New Year's Eve party and dining to kiss 2026 goodbye at Neon Pigeon."
  },
  {
   "title": "NYE beach countdown party & BBQ at Coastes",
@@ -433,7 +444,7 @@
   "start_date": "2026-12-31",
   "end_date": null,
   "time": null,
-  "venue": null,
+  "venue": "Planter's Shed",
   "price": null,
   "category": "food",
   "url": "https://thehoneycombers.com/singapore/event/a-new-years-eve-celebration-in-the-rainforest-at-planters-shed/",
@@ -444,7 +455,7 @@
   "start_date": "2026-12-31",
   "end_date": null,
   "time": null,
-  "venue": null,
+  "venue": "The Standard",
   "price": null,
   "category": "nightlife",
   "url": "https://thehoneycombers.com/singapore/event/its-a-circus-out-here-new-years-eve-at-the-standard-singapore/",
@@ -482,6 +493,39 @@
   "category": "nightlife",
   "url": "https://thehoneycombers.com/singapore/event/pop-pour-indulge-at-cygnet-bar/",
   "summary": "Celebrate the new year with drinks and countdown festivities at Cygnet Bar."
+ },
+ {
+  "title": "Ring in 2027 at The Nanson House Party",
+  "start_date": "2026-12-31",
+  "end_date": "2027-01-01",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "nightlife",
+  "url": "https://thehoneycombers.com/singapore/event/ring-in-2027-at-the-nanson-house-party/",
+  "summary": "Ring in the new year with The Nanson House Party countdown celebration."
+ },
+ {
+  "title": "Tampines in Bloom – Countdown Concert",
+  "start_date": "2026-12-31",
+  "end_date": "2027-01-01",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "music",
+  "url": "https://thehoneycombers.com/singapore/event/tampines-in-bloom-two-days-of-festivities-one-spectacular-countdown-at-our-tampines-hub/",
+  "summary": "A spectacular countdown concert and community festival to ring in the New Year."
+ },
+ {
+  "title": "The Final Take",
+  "start_date": "2026-12-31",
+  "end_date": "2027-01-01",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "nightlife",
+  "url": "https://thehoneycombers.com/singapore/event/the-final-take-a-red-carpet-affair/",
+  "summary": "A red-carpet countdown affair to celebrate the arrival of the new year."
  },
  {
   "title": "Woobar's Eclipse: Black & Bronze Countdown Party",
