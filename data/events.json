@@ -66,17 +66,6 @@
   "summary": "A unique community market offering food and goods in Central Singapore."
  },
  {
-  "title": "JisuLife Global Experience Store",
-  "start_date": "2026-09-28",
-  "end_date": "2026-12-26",
-  "time": "11:00 am - 10:00 pm",
-  "venue": "260 Orchard Road, Courts Nojima, The Heeren, #01-01, Singapore 238855",
-  "price": null,
-  "category": "other",
-  "url": "https://thesmartlocal.com/read/jisulife-global-experience-store/",
-  "summary": "A global pop-up experience store by JisuLife located at The Heeren."
- },
- {
   "title": "BuzzAttack: The Live Game Show Experience in Singapore",
   "start_date": "2026-09-29",
   "end_date": "2026-12-29",
@@ -493,6 +482,17 @@
   "category": "nightlife",
   "url": "https://thehoneycombers.com/singapore/event/pop-pour-indulge-at-cygnet-bar/",
   "summary": "Celebrate the new year with drinks and countdown festivities at Cygnet Bar."
+ },
+ {
+  "title": "Ring in 2027 at Stamford Social's Studio 54 Disco Party",
+  "start_date": "2026-12-31",
+  "end_date": "2027-01-01",
+  "time": null,
+  "venue": "Stamford Social",
+  "price": null,
+  "category": "nightlife",
+  "url": "https://thehoneycombers.com/singapore/event/ring-in-2027-at-stamford-socials-studio-54-disco-party/",
+  "summary": "A Studio 54-themed disco party to celebrate New Year's Eve at Stamford Social."
  },
  {
   "title": "Ring in 2027 at The Nanson House Party",
