@@ -121,6 +121,17 @@
   "summary": "A seasonal festive celebration."
  },
  {
+  "title": "Zoolympix: Stars of Mandai Festive Challenge",
+  "start_date": "2026-11-07",
+  "end_date": "2027-01-03",
+  "time": "10:00 am - 7:00 pm",
+  "venue": null,
+  "price": null,
+  "category": "outdoors",
+  "url": "https://thesmartlocal.com/read/mandai-zoolympix/",
+  "summary": "A festive interactive challenge taking place across Mandai Wildlife Reserve."
+ },
+ {
   "title": "Christmas with Peanuts at Frasers Property SG malls!",
   "start_date": "2026-11-13",
   "end_date": "2026-12-31",
@@ -242,17 +253,6 @@
   "summary": "Festive dining experiences and midnight toasts at Courtyard by Marriott Singapore Novena."
  },
  {
-  "title": "Palimpsest – A solo exhibition by Lim Tze Peng",
-  "start_date": "2026-12-11",
-  "end_date": "2026-12-27",
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "arts",
-  "url": "https://thehoneycombers.com/singapore/event/palimpsest-a-solo-exhibition-by-lim-tze-peng/",
-  "summary": "A solo art exhibition titled Palimpsest featuring works by Lim Tze Peng."
- },
- {
   "title": "Singular Season",
   "start_date": "2026-12-11",
   "end_date": "2027-01-03",
@@ -319,28 +319,6 @@
   "summary": "Festive dining celebrations and grills at Skirt in W Singapore Sentosa Cove."
  },
  {
-  "title": "Bach Collegium Japan: Handel’s Messiah",
-  "start_date": "2026-12-26",
-  "end_date": "2026-12-27",
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "music",
-  "url": "https://thehoneycombers.com/singapore/event/bach-collegium-japan-handels-messiah/",
-  "summary": "The renowned Bach Collegium Japan presents a live performance of Handel’s choral masterpiece, Messiah."
- },
- {
-  "title": "ActiveSG Year-End Fiesta",
-  "start_date": "2026-12-27",
-  "end_date": null,
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "festival",
-  "url": "https://thehoneycombers.com/singapore/event/activesg-year-end-fiesta/",
-  "summary": "A celebratory year-end sports and fitness fiesta organized by ActiveSG."
- },
- {
   "title": "A Philharmonic New Year's Eve 2027 Gala Concert",
   "start_date": "2026-12-31",
   "end_date": null,
@@ -356,7 +334,7 @@
   "start_date": "2026-12-31",
   "end_date": null,
   "time": null,
-  "venue": null,
+  "venue": "Firangi Clear",
   "price": null,
   "category": "food",
   "url": "https://thehoneycombers.com/singapore/event/a-very-firangi-new-year/",
@@ -499,7 +477,7 @@
   "start_date": "2026-12-31",
   "end_date": "2027-01-01",
   "time": null,
-  "venue": null,
+  "venue": "The Nanson",
   "price": null,
   "category": "nightlife",
   "url": "https://thehoneycombers.com/singapore/event/ring-in-2027-at-the-nanson-house-party/",
