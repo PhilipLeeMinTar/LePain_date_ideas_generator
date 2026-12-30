@@ -1,16 +1,5 @@
 [
  {
-  "title": "Run Club",
-  "start_date": "2026-03-24",
-  "end_date": "2026-12-29",
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "outdoors",
-  "url": "https://thehoneycombers.com/singapore/event/the-life-run-club/",
-  "summary": "A recurring sports and fitness run club session."
- },
- {
   "title": "Cocktails and Close-Up Magic",
   "start_date": "2026-03-25",
   "end_date": "2026-12-31",
@@ -64,17 +53,6 @@
   "category": "market",
   "url": "https://thehoneycombers.com/singapore/event/discover-a-market-with-a-difference/",
   "summary": "A unique community market offering food and goods in Central Singapore."
- },
- {
-  "title": "BuzzAttack: The Live Game Show Experience in Singapore",
-  "start_date": "2026-09-29",
-  "end_date": "2026-12-29",
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "arts",
-  "url": "https://thehoneycombers.com/singapore/event/buzzattack-singapore/",
-  "summary": "An interactive live game show experience in Singapore."
  },
  {
   "title": "Decathlon -18 dC Winter[proof] Capsules",
@@ -185,17 +163,6 @@
   "category": "arts",
   "url": "https://thehoneycombers.com/singapore/event/river-of-luck/",
   "summary": "An arts and cultural celebration installation themed around prosperity and luck."
- },
- {
-  "title": "Celebrate Christmas at Fortuna Trattoria",
-  "start_date": "2026-11-26",
-  "end_date": "2026-12-29",
-  "time": null,
-  "venue": "Fortuna Trattoria",
-  "price": null,
-  "category": "food",
-  "url": "https://thehoneycombers.com/singapore/event/celebrate-christmas-the-neapolitan-way-at-fortuna-trattoria/",
-  "summary": "Neapolitan-style Christmas dining celebrations at Fortuna Trattoria."
  },
  {
   "title": "Indian-Inspired festive east at Firangi Superstar",
@@ -570,6 +537,17 @@
   "category": "music",
   "url": "https://ticketmaster.sg/activity/detail/27sg_westlife",
   "summary": "Irish boyband Westlife celebrates their 25th anniversary with a two-night revival tour."
+ },
+ {
+  "title": "RWS unveils Bet with Nature: ArtHouse Oceanarium 2027",
+  "start_date": "2027-01-19",
+  "end_date": "2027-01-25",
+  "time": null,
+  "venue": "Resorts World Sentosa",
+  "price": null,
+  "category": "arts",
+  "url": "https://thehoneycombers.com/singapore/event/bet-with-nature-arthouse-oceanarium-2027/",
+  "summary": "An art exhibition presented at Resorts World Sentosa's ArtHouse Oceanarium."
  },
  {
   "title": "Singapore Art Week 2027",
