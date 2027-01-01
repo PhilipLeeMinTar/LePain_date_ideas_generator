@@ -1,16 +1,5 @@
 [
  {
-  "title": "Cocktails and Close-Up Magic",
-  "start_date": "2026-03-25",
-  "end_date": "2026-12-31",
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "nightlife",
-  "url": "https://thehoneycombers.com/singapore/event/bar-magic-live-cocktails-and-magic/",
-  "summary": "An intimate evening of live close-up magic paired with cocktails."
- },
- {
   "title": "Sci-Fi Pop-up Library",
   "start_date": "2026-05-14",
   "end_date": "2027-04-11",
@@ -44,61 +33,6 @@
   "summary": "A Disney-themed floral display exhibition hosted at Floral Fantasy."
  },
  {
-  "title": "Central Singapore Market: A Market with a Difference",
-  "start_date": "2026-07-17",
-  "end_date": "2026-12-31",
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "market",
-  "url": "https://thehoneycombers.com/singapore/event/discover-a-market-with-a-difference/",
-  "summary": "A unique community market offering food and goods in Central Singapore."
- },
- {
-  "title": "Decathlon -18 dC Winter[proof] Capsules",
-  "start_date": "2026-10-29",
-  "end_date": "2026-12-31",
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "outdoors",
-  "url": "https://thehoneycombers.com/singapore/event/decathlon-18oc-winterproof-capsules/",
-  "summary": "A sub-zero experiential capsule test for Decathlon winter gear."
- },
- {
-  "title": "Decathlon -18&ordm;C Winter[proof] Capsules",
-  "start_date": "2026-10-29",
-  "end_date": "2026-12-31",
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "other",
-  "url": "https://thehoneycombers.com/singapore/event/decathlon-18oc-winterproof-capsules/",
-  "summary": "Sub-zero cold capsule experience testing winter gear by Decathlon."
- },
- {
-  "title": "Decathlon -18ºC Winter[proof] Capsules",
-  "start_date": "2026-10-29",
-  "end_date": "2026-12-31",
-  "time": null,
-  "venue": "Decathlon",
-  "price": null,
-  "category": "other",
-  "url": "https://thehoneycombers.com/singapore/event/decathlon-18oc-winterproof-capsules/",
-  "summary": "Sub-zero cold-weather testing experience by Decathlon."
- },
- {
-  "title": "A Season Aglow",
-  "start_date": "2026-11-01",
-  "end_date": "2026-12-31",
-  "time": null,
-  "venue": "Sofitel Singapore City Centre",
-  "price": null,
-  "category": "festival",
-  "url": "https://thehoneycombers.com/singapore/event/a-season-aglow-at-sofitel-singapore-city-centre/",
-  "summary": "A seasonal festive celebration."
- },
- {
   "title": "Zoolympix: Stars of Mandai Festive Challenge",
   "start_date": "2026-11-07",
   "end_date": "2027-01-03",
@@ -108,17 +42,6 @@
   "category": "outdoors",
   "url": "https://thesmartlocal.com/read/mandai-zoolympix/",
   "summary": "A festive interactive challenge taking place across Mandai Wildlife Reserve."
- },
- {
-  "title": "Christmas with Peanuts at Frasers Property SG malls!",
-  "start_date": "2026-11-13",
-  "end_date": "2026-12-31",
-  "time": null,
-  "venue": "Frasers Property SG malls",
-  "price": null,
-  "category": "festival",
-  "url": "https://thehoneycombers.com/singapore/event/a-happy-jolly-christmas-with-peanuts-at-the-malls-of-frasers-property-singapore/",
-  "summary": "A Peanuts-themed Christmas celebration hosted across Frasers Property shopping malls."
  },
  {
   "title": "Great Christmas Village at Orchard Road",
@@ -143,17 +66,6 @@
   "summary": "Festive installations and holiday activities featuring Mochiak & AhWoo across Lendlease malls."
  },
  {
-  "title": "Unwrap this season with family-friendly activities!",
-  "start_date": "2026-11-16",
-  "end_date": "2026-12-31",
-  "time": null,
-  "venue": "Downtown East",
-  "price": null,
-  "category": "other",
-  "url": "https://thehoneycombers.com/singapore/event/downtown-east-celebrates-christmas-with-a-sweet-line-up-of-festive-experiences-for-all-ages/",
-  "summary": "Downtown East celebrates Christmas with a lineup of festive family experiences."
- },
- {
   "title": "River of Luck!",
   "start_date": "2026-11-20",
   "end_date": "2027-01-31",
@@ -163,28 +75,6 @@
   "category": "arts",
   "url": "https://thehoneycombers.com/singapore/event/river-of-luck/",
   "summary": "An arts and cultural celebration installation themed around prosperity and luck."
- },
- {
-  "title": "Cygnet Supper Club presents After Dark with Lark",
-  "start_date": "2026-12-04",
-  "end_date": "2026-12-31",
-  "time": null,
-  "venue": "Cygnet Supper Club",
-  "price": null,
-  "category": "food",
-  "url": "https://thehoneycombers.com/singapore/event/cygnet-supper-club-presents-after-dark-with-lark/",
-  "summary": "A late-night supper club and dining experience presented by Cygnet and Lark."
- },
- {
-  "title": "BBSG 2026",
-  "start_date": "2026-12-08",
-  "end_date": "2026-12-31",
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "other",
-  "url": "https://thehoneycombers.com/singapore/event/the-boys-brigade-share-a-gift-bbsg-project-2026/",
-  "summary": "The annual Boys' Brigade Share-A-Gift community project."
  },
  {
   "title": "Festive at Courtyard by Marriott Singapore Novena",
@@ -207,17 +97,6 @@
   "category": "arts",
   "url": "https://thehoneycombers.com/singapore/event/singular-season-new-works-by-singaporean-artist-loi-cai-xiang/",
   "summary": "An art exhibition presenting new works by Singaporean artist Loi Cai Xiang."
- },
- {
-  "title": "BTS The City Arirang @ the National Museum of Singapore",
-  "start_date": "2026-12-12",
-  "end_date": "2026-12-31",
-  "time": null,
-  "venue": "National Museum of Singapore",
-  "price": null,
-  "category": "arts",
-  "url": "https://thehoneycombers.com/singapore/event/bts-the-city-arirang-at-the-national-museum-of-singapore/",
-  "summary": "A BTS cultural exhibition held at the National Museum of Singapore."
  },
  {
   "title": "Jemma's exclusive collections at Takashimaya",
@@ -253,28 +132,6 @@
   "summary": "Festive dining celebrations and grills at Skirt in W Singapore Sentosa Cove."
  },
  {
-  "title": "A Philharmonic New Year's Eve 2027 Gala Concert",
-  "start_date": "2026-12-31",
-  "end_date": null,
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "music",
-  "url": "https://thehoneycombers.com/singapore/event/a-philharmonic-new-years-eve-2027-gala-concert/",
-  "summary": "A philharmonic gala concert ringing in New Year's Eve 2027."
- },
- {
-  "title": "A Very Firangi New Year",
-  "start_date": "2026-12-31",
-  "end_date": null,
-  "time": null,
-  "venue": "Firangi Clear",
-  "price": null,
-  "category": "food",
-  "url": "https://thehoneycombers.com/singapore/event/a-very-firangi-new-year/",
-  "summary": "A festive New Year's Eve dining celebration."
- },
- {
   "title": "Countdown at Sohaus, Moutai House Singapore",
   "start_date": "2026-12-31",
   "end_date": "2027-01-01",
@@ -284,28 +141,6 @@
   "category": "nightlife",
   "url": "https://thehoneycombers.com/singapore/event/countdown-at-sohaus-moutai-house-singapore/",
   "summary": "New Year's Eve countdown party at Sohaus in Moutai House Singapore."
- },
- {
-  "title": "Countdown to 2027 in nature's embrace",
-  "start_date": "2026-12-31",
-  "end_date": null,
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "food",
-  "url": "https://thehoneycombers.com/singapore/event/countdown-to-2027-in-natures-embrace/",
-  "summary": "New Year's Eve countdown dining event set in nature."
- },
- {
-  "title": "Fat & Fabulous: NYE Edition at Fat Prince",
-  "start_date": "2026-12-31",
-  "end_date": null,
-  "time": null,
-  "venue": "Fat Prince",
-  "price": null,
-  "category": "food",
-  "url": "https://thehoneycombers.com/singapore/event/fat-fabulous-nye-edition-at-fat-prince/",
-  "summary": "A special New Year's Eve edition dining party at Fat Prince."
  },
  {
   "title": "Green Lights, New Heights: NYE at Canopy Changi Village",
@@ -319,17 +154,6 @@
   "summary": "New Year's Eve countdown party held at Canopy Changi Village."
  },
  {
-  "title": "Kiss 2026 Goodbye with Neon Pigeon",
-  "start_date": "2026-12-31",
-  "end_date": null,
-  "time": null,
-  "venue": "Neon Pigeon",
-  "price": null,
-  "category": "food",
-  "url": "https://thehoneycombers.com/singapore/event/kiss-2026-goodbye-with-neon-pigeon/",
-  "summary": "New Year's Eve party and dining to kiss 2026 goodbye at Neon Pigeon."
- },
- {
   "title": "NYE beach countdown party & BBQ at Coastes",
   "start_date": "2026-12-31",
   "end_date": "2027-01-01",
@@ -339,50 +163,6 @@
   "category": "nightlife",
   "url": "https://thehoneycombers.com/singapore/event/nye-2026-at-coastes-beach-bbq-live-music-countdown-party/",
   "summary": "A seaside New Year's Eve celebration with beach BBQ, live music, and a countdown party at Coastes."
- },
- {
-  "title": "NYE celebration in the rainforest at Planter's Shed",
-  "start_date": "2026-12-31",
-  "end_date": null,
-  "time": null,
-  "venue": "Planter's Shed",
-  "price": null,
-  "category": "food",
-  "url": "https://thehoneycombers.com/singapore/event/a-new-years-eve-celebration-in-the-rainforest-at-planters-shed/",
-  "summary": "Rainforest-themed New Year's Eve celebration at Planter's Shed."
- },
- {
-  "title": "New Year's Eve Party at The Standard",
-  "start_date": "2026-12-31",
-  "end_date": null,
-  "time": null,
-  "venue": "The Standard",
-  "price": null,
-  "category": "nightlife",
-  "url": "https://thehoneycombers.com/singapore/event/its-a-circus-out-here-new-years-eve-at-the-standard-singapore/",
-  "summary": "Circus-themed New Year's Eve party at The Standard."
- },
- {
-  "title": "New Year's Eve countdown at Allora Ristorante & Bar",
-  "start_date": "2026-12-31",
-  "end_date": null,
-  "time": null,
-  "venue": "Allora Ristorante & Bar",
-  "price": null,
-  "category": "food",
-  "url": "https://thehoneycombers.com/singapore/event/new-years-eve-countdown-at-allora-ristorante-bar/",
-  "summary": "New Year's Eve countdown dinner and drinks at Allora Ristorante & Bar."
- },
- {
-  "title": "New Year’s Eve dinner at Cygnet",
-  "start_date": "2026-12-31",
-  "end_date": null,
-  "time": null,
-  "venue": "Cygnet",
-  "price": null,
-  "category": "food",
-  "url": "https://thehoneycombers.com/singapore/event/new-years-eve-dinner-at-cygnet/",
-  "summary": "A celebratory New Year's Eve dining experience at Cygnet."
  },
  {
   "title": "Pop, Pour & Indulge at Cygnet Bar",
@@ -440,15 +220,26 @@
   "summary": "A red-carpet countdown affair to celebrate the arrival of the new year."
  },
  {
-  "title": "Woobar's Eclipse: Black & Bronze Countdown Party",
-  "start_date": "2026-12-31",
+  "title": "Prosperity in Full Swing",
+  "start_date": "2027-01-01",
+  "end_date": "2027-02-14",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "other",
+  "url": "https://thehoneycombers.com/singapore/event/prosperity-in-full-swing-with-changi-city-point-kinex-and-the-clementi-mall/",
+  "summary": "Lunar New Year festivities and shopping rewards across participating malls."
+ },
+ {
+  "title": "Beginner watercolour class in Sembawang",
+  "start_date": "2027-01-02",
   "end_date": null,
   "time": null,
-  "venue": "Woobar",
+  "venue": null,
   "price": null,
-  "category": "nightlife",
-  "url": "https://thehoneycombers.com/singapore/event/ring-in-2027-at-woobars-eclipse-black-bronze-countdown-party/",
-  "summary": "Ring in 2027 in style at Woobar's Black & Bronze countdown party."
+  "category": "workshop",
+  "url": "https://thehoneycombers.com/singapore/event/beginner-watercolour-class-in-sembawang-try-watercolour/",
+  "summary": "An introductory watercolour painting workshop for beginners in Sembawang."
  },
  {
   "title": "Sienna Spiro - My House Tour",
@@ -473,6 +264,28 @@
   "summary": "Cosmoverse 2027 arts and cultural gathering in Singapore."
  },
  {
+  "title": "Irish dance course for adults",
+  "start_date": "2027-01-07",
+  "end_date": "2027-02-25",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "arts",
+  "url": "https://thehoneycombers.com/singapore/event/irish-dance-course-for-adults/",
+  "summary": "A multi-week course introducing adults to traditional Irish dancing."
+ },
+ {
+  "title": "New Year New Me - Reading Habit (1/2)",
+  "start_date": "2027-01-07",
+  "end_date": null,
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "arts",
+  "url": "https://thehoneycombers.com/singapore/event/new-year-new-me-reading-habit-1-2%f0%9f%93%9a/",
+  "summary": "A guided session aimed at cultivating strong reading habits for the new year."
+ },
+ {
   "title": "Jay Chou “Carnival II” World Tour 2027 in Singapore",
   "start_date": "2027-01-08",
   "end_date": "2027-01-10",
@@ -482,6 +295,28 @@
   "category": "music",
   "url": "https://ticketmaster.sg/activity/detail/27sg_jaychou",
   "summary": "Mandopop king Jay Chou celebrates 25 years of music with a three-day concert at the National Stadium."
+ },
+ {
+  "title": "New Moon in Capricorn Healing Circle 2027",
+  "start_date": "2027-01-08",
+  "end_date": null,
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "workshop",
+  "url": "https://thehoneycombers.com/singapore/event/new-moon-in-capricorn-healing-circle-2027/",
+  "summary": "A wellness healing circle aligned with the New Moon in Capricorn."
+ },
+ {
+  "title": "Aisha Rosli and Faris Heizer Duo Exhibition",
+  "start_date": "2027-01-09",
+  "end_date": "2027-02-27",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "arts",
+  "url": "https://thehoneycombers.com/singapore/event/before-i-sink-into-the-deep-sleep-i-want-to-hear-the-dawn-chorus/",
+  "summary": "A duo art exhibition featuring works by Aisha Rosli and Faris Heizer."
  },
  {
   "title": "The Body Remembers, The Body Rewrites",
@@ -495,6 +330,39 @@
   "summary": "An arts and cultural exhibition exploring memory and the body."
  },
  {
+  "title": "Island Dance",
+  "start_date": "2027-01-16",
+  "end_date": "2027-01-17",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "arts",
+  "url": "https://thehoneycombers.com/singapore/event/island-dance/",
+  "summary": "A dance showcase and performance event celebrating island culture and movement."
+ },
+ {
+  "title": "S$XX,XXX",
+  "start_date": "2027-01-16",
+  "end_date": "2027-02-28",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "arts",
+  "url": "https://thehoneycombers.com/singapore/event/sxxxxx-the-final-title-is-the-sum-of-all-artwork-prices-in-the-exhibition/",
+  "summary": "An art exhibition exploring the commercial value of art, titled after the sum of all artwork prices."
+ },
+ {
+  "title": "The Festive Edit: Indian & Western Occasion",
+  "start_date": "2027-01-16",
+  "end_date": null,
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "workshop",
+  "url": "https://thehoneycombers.com/singapore/event/the-festive-edit-indian-western-occasion-dressing/",
+  "summary": "A styling and dressing workshop exploring Indian and Western festive attire."
+ },
+ {
   "title": "Westlife 25: The Anniversary World Tour",
   "start_date": "2027-01-16",
   "end_date": "2027-01-17",
@@ -504,6 +372,17 @@
   "category": "music",
   "url": "https://ticketmaster.sg/activity/detail/27sg_westlife",
   "summary": "Irish boyband Westlife celebrates their 25th anniversary with a two-night revival tour."
+ },
+ {
+  "title": "Oh! Golden Mile Art Walk 2027",
+  "start_date": "2027-01-17",
+  "end_date": "2027-01-31",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "arts",
+  "url": "https://thehoneycombers.com/singapore/event/oh-golden-mile-art-walk-2027/",
+  "summary": "A community-focused art walk through the Golden Mile neighbourhood."
  },
  {
   "title": "RWS unveils Bet with Nature: ArtHouse Oceanarium 2027",
@@ -517,6 +396,39 @@
   "summary": "An art exhibition presented at Resorts World Sentosa's ArtHouse Oceanarium."
  },
  {
+  "title": "How We Hold What’s Possible – Movement II",
+  "start_date": "2027-01-20",
+  "end_date": "2027-01-31",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "arts",
+  "url": "https://thehoneycombers.com/singapore/event/pinaree-sanpitak-how-we-hold-whats-possible-movement-ii/",
+  "summary": "An exhibition showcasing contemporary works by artist Pinaree Sanpitak."
+ },
+ {
+  "title": "Ladies' Night at HER Wellness Club: When Is It My Turn?",
+  "start_date": "2027-01-20",
+  "end_date": null,
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "workshop",
+  "url": "https://thehoneycombers.com/singapore/event/ladies-night-at-her-wellness-club-when-is-it-my-turn-with-margaret-tan/",
+  "summary": "A wellness workshop and discussion on self-prioritisation led by Margaret Tan."
+ },
+ {
+  "title": "Discover contemporary art at Art SG this January",
+  "start_date": "2027-01-21",
+  "end_date": "2027-01-24",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "arts",
+  "url": "https://thehoneycombers.com/singapore/event/discover-whats-next-in-contemporary-art-at-art-sg-this-january/",
+  "summary": "Southeast Asia's leading international contemporary art fair showcasing global galleries."
+ },
+ {
   "title": "Singapore Art Week 2027",
   "start_date": "2027-01-21",
   "end_date": "2027-01-31",
@@ -526,6 +438,17 @@
   "category": "arts",
   "url": "https://thesmartlocal.com/read/singapore-art-week-2027/",
   "summary": "An annual islandwide celebration of visual arts showcasing diverse exhibitions and performances."
+ },
+ {
+  "title": "The Perfect Brew: Singapore's Chinese Tea Culture",
+  "start_date": "2027-01-27",
+  "end_date": null,
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "arts",
+  "url": "https://thehoneycombers.com/singapore/event/a-librarians-world-the-perfect-brew-singapores-chinese-tea-culture/",
+  "summary": "A cultural exploration into the history and traditions of Chinese tea culture in Singapore."
  },
  {
   "title": "The Higher Reset | A HoneyGlow Dinner",
