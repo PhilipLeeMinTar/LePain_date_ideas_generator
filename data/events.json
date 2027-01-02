@@ -33,6 +33,39 @@
   "summary": "A Disney-themed floral display exhibition hosted at Floral Fantasy."
  },
  {
+  "title": "Fan Chang Tien: Rhythm of the Southern Brush",
+  "start_date": "2026-10-16",
+  "end_date": "2027-01-16",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "arts",
+  "url": "https://thehoneycombers.com/singapore/event/fan-chang-tien-rhythm-of-the-southern-brush/",
+  "summary": "An art exhibition celebrating the works of ink master Fan Chang Tien."
+ },
+ {
+  "title": "HIIT the Beach",
+  "start_date": "2026-10-24",
+  "end_date": "2027-01-31",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "outdoors",
+  "url": "https://thehoneycombers.com/singapore/event/hiit-the-beach/",
+  "summary": "High-intensity interval training fitness sessions on the beach."
+ },
+ {
+  "title": "Dram & Discourse",
+  "start_date": "2026-10-27",
+  "end_date": "2027-01-26",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "arts",
+  "url": "https://thehoneycombers.com/singapore/event/dram-discourse/",
+  "summary": "An arts and culture event series pairing discussions with drinks."
+ },
+ {
   "title": "Zoolympix: Stars of Mandai Festive Challenge",
   "start_date": "2026-11-07",
   "end_date": "2027-01-03",
@@ -42,6 +75,17 @@
   "category": "outdoors",
   "url": "https://thesmartlocal.com/read/mandai-zoolympix/",
   "summary": "A festive interactive challenge taking place across Mandai Wildlife Reserve."
+ },
+ {
+  "title": "Two of a Kind II",
+  "start_date": "2026-11-12",
+  "end_date": "2027-01-02",
+  "time": null,
+  "venue": "Cuturi Gallery",
+  "price": null,
+  "category": "arts",
+  "url": "https://thehoneycombers.com/singapore/event/two-of-a-kind-ii-ching-kai-marla-bendini-at-cuturi-gallery/",
+  "summary": "A dual exhibition showcasing artwork by Ching Kai and Marla Bendini."
  },
  {
   "title": "Great Christmas Village at Orchard Road",
@@ -66,6 +110,28 @@
   "summary": "Festive installations and holiday activities featuring Mochiak & AhWoo across Lendlease malls."
  },
  {
+  "title": "Lego Santa’s Toy Factory at Great Christmas Village",
+  "start_date": "2026-11-16",
+  "end_date": "2027-01-03",
+  "time": null,
+  "venue": "Orchard Road",
+  "price": null,
+  "category": "festival",
+  "url": "https://thehoneycombers.com/singapore/event/lego-santas-toy-factory-at-great-christmas-village-on-orchard-road/",
+  "summary": "An interactive Lego-themed Santa's Toy Factory installation on Orchard Road."
+ },
+ {
+  "title": "A festive afternoon tea by the waterfront at Woobar",
+  "start_date": "2026-11-19",
+  "end_date": "2027-01-17",
+  "time": null,
+  "venue": "Woobar, W Singapore - Sentosa Cove",
+  "price": null,
+  "category": "food",
+  "url": "https://thehoneycombers.com/singapore/event/a-festive-afternoon-tea-by-the-waterfront-at-woobar-w-singapore-sentosa-cove/",
+  "summary": "Holiday-themed afternoon tea service by the waterfront at Woobar."
+ },
+ {
   "title": "River of Luck!",
   "start_date": "2026-11-20",
   "end_date": "2027-01-31",
@@ -77,6 +143,28 @@
   "summary": "An arts and cultural celebration installation themed around prosperity and luck."
  },
  {
+  "title": "A Christmas Story by World Christmas Market",
+  "start_date": "2026-11-26",
+  "end_date": "2027-01-03",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "market",
+  "url": "https://thehoneycombers.com/singapore/event/step-into-a-festive-wonderland-at-a-christmas-story-by-world-christmas-market/",
+  "summary": "A festive holiday wonderland and market featuring international seasonal treats and shopping."
+ },
+ {
+  "title": "Sips of wonder at Mo Bar with Penhaligon’s",
+  "start_date": "2026-12-04",
+  "end_date": "2027-01-04",
+  "time": null,
+  "venue": "Mo Bar",
+  "price": null,
+  "category": "food",
+  "url": "https://thehoneycombers.com/singapore/event/sips-of-wonder-at-mo-bar-with-penhaligons/",
+  "summary": "A fragrance-inspired cocktail collaboration between Mo Bar and perfume house Penhaligon's."
+ },
+ {
   "title": "Festive at Courtyard by Marriott Singapore Novena",
   "start_date": "2026-12-08",
   "end_date": "2027-01-10",
@@ -86,6 +174,17 @@
   "category": "food",
   "url": "https://thehoneycombers.com/singapore/event/from-festive-tables-to-midnight-toasts-at-courtyard-by-marriott-singapore-novena/",
   "summary": "Festive dining experiences and midnight toasts at Courtyard by Marriott Singapore Novena."
+ },
+ {
+  "title": "Pappare! Udon Shin × L'Antica Pizzeria da Michele",
+  "start_date": "2026-12-09",
+  "end_date": "2027-01-10",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "food",
+  "url": "https://thehoneycombers.com/singapore/event/pappare-udon-shin-x-lantica-pizzeria-da-michele/",
+  "summary": "A limited culinary collaboration between Udon Shin and L'Antica Pizzeria da Michele."
  },
  {
   "title": "Singular Season",
@@ -110,6 +209,17 @@
   "summary": "A showcase of two new collections by Jemma, exclusive to Takashimaya."
  },
  {
+  "title": "A season of renewal at Banyan Tree Spa",
+  "start_date": "2026-12-16",
+  "end_date": "2027-01-31",
+  "time": null,
+  "venue": "Banyan Tree Spa",
+  "price": null,
+  "category": "other",
+  "url": "https://thehoneycombers.com/singapore/event/a-season-of-renewal-at-banyan-tree-spa/",
+  "summary": "Seasonal rejuvenation and wellness spa treatments at Banyan Tree Spa."
+ },
+ {
   "title": "The Story of Studio Ghibli",
   "start_date": "2026-12-18",
   "end_date": "2027-07-04",
@@ -132,92 +242,15 @@
   "summary": "Festive dining celebrations and grills at Skirt in W Singapore Sentosa Cove."
  },
  {
-  "title": "Countdown at Sohaus, Moutai House Singapore",
-  "start_date": "2026-12-31",
-  "end_date": "2027-01-01",
+  "title": "Audio House year-end electronics sale",
+  "start_date": "2026-12-25",
+  "end_date": "2027-01-06",
   "time": null,
-  "venue": "Sohaus, Moutai House Singapore",
+  "venue": "Audio House",
   "price": null,
-  "category": "nightlife",
-  "url": "https://thehoneycombers.com/singapore/event/countdown-at-sohaus-moutai-house-singapore/",
-  "summary": "New Year's Eve countdown party at Sohaus in Moutai House Singapore."
- },
- {
-  "title": "Green Lights, New Heights: NYE at Canopy Changi Village",
-  "start_date": "2026-12-31",
-  "end_date": "2027-01-01",
-  "time": null,
-  "venue": "Canopy Changi Village",
-  "price": null,
-  "category": "nightlife",
-  "url": "https://thehoneycombers.com/singapore/event/green-lights-new-heights-new-years-eve-party-at-canopy-changi-village/",
-  "summary": "New Year's Eve countdown party held at Canopy Changi Village."
- },
- {
-  "title": "NYE beach countdown party & BBQ at Coastes",
-  "start_date": "2026-12-31",
-  "end_date": "2027-01-01",
-  "time": null,
-  "venue": "Coastes",
-  "price": null,
-  "category": "nightlife",
-  "url": "https://thehoneycombers.com/singapore/event/nye-2026-at-coastes-beach-bbq-live-music-countdown-party/",
-  "summary": "A seaside New Year's Eve celebration with beach BBQ, live music, and a countdown party at Coastes."
- },
- {
-  "title": "Pop, Pour & Indulge at Cygnet Bar",
-  "start_date": "2026-12-31",
-  "end_date": "2027-01-01",
-  "time": null,
-  "venue": "Cygnet Bar",
-  "price": null,
-  "category": "nightlife",
-  "url": "https://thehoneycombers.com/singapore/event/pop-pour-indulge-at-cygnet-bar/",
-  "summary": "Celebrate the new year with drinks and countdown festivities at Cygnet Bar."
- },
- {
-  "title": "Ring in 2027 at Stamford Social's Studio 54 Disco Party",
-  "start_date": "2026-12-31",
-  "end_date": "2027-01-01",
-  "time": null,
-  "venue": "Stamford Social",
-  "price": null,
-  "category": "nightlife",
-  "url": "https://thehoneycombers.com/singapore/event/ring-in-2027-at-stamford-socials-studio-54-disco-party/",
-  "summary": "A Studio 54-themed disco party to celebrate New Year's Eve at Stamford Social."
- },
- {
-  "title": "Ring in 2027 at The Nanson House Party",
-  "start_date": "2026-12-31",
-  "end_date": "2027-01-01",
-  "time": null,
-  "venue": "The Nanson",
-  "price": null,
-  "category": "nightlife",
-  "url": "https://thehoneycombers.com/singapore/event/ring-in-2027-at-the-nanson-house-party/",
-  "summary": "Ring in the new year with The Nanson House Party countdown celebration."
- },
- {
-  "title": "Tampines in Bloom – Countdown Concert",
-  "start_date": "2026-12-31",
-  "end_date": "2027-01-01",
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "music",
-  "url": "https://thehoneycombers.com/singapore/event/tampines-in-bloom-two-days-of-festivities-one-spectacular-countdown-at-our-tampines-hub/",
-  "summary": "A spectacular countdown concert and community festival to ring in the New Year."
- },
- {
-  "title": "The Final Take",
-  "start_date": "2026-12-31",
-  "end_date": "2027-01-01",
-  "time": null,
-  "venue": null,
-  "price": null,
-  "category": "nightlife",
-  "url": "https://thehoneycombers.com/singapore/event/the-final-take-a-red-carpet-affair/",
-  "summary": "A red-carpet countdown affair to celebrate the arrival of the new year."
+  "category": "other",
+  "url": "https://thehoneycombers.com/singapore/event/audio-house-year-end-electronics-sale/",
+  "summary": "A year-end consumer electronics promotional sale at Audio House."
  },
  {
   "title": "Prosperity in Full Swing",
@@ -427,6 +460,17 @@
   "category": "arts",
   "url": "https://thehoneycombers.com/singapore/event/discover-whats-next-in-contemporary-art-at-art-sg-this-january/",
   "summary": "Southeast Asia's leading international contemporary art fair showcasing global galleries."
+ },
+ {
+  "title": "S.E.A. Focus 2027",
+  "start_date": "2027-01-21",
+  "end_date": "2027-01-24",
+  "time": null,
+  "venue": null,
+  "price": null,
+  "category": "arts",
+  "url": "https://thehoneycombers.com/singapore/event/s-e-a-focus-2027-explores-the-theme-better-worlds-for-its-ninth-edition/",
+  "summary": "A Southeast Asian contemporary art showcase exploring the theme 'Better Worlds'."
  },
  {
   "title": "Singapore Art Week 2027",
